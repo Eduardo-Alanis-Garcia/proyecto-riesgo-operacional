@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#092973">
+  <title>Abonos SPEI demorados · Monitor de riesgo</title>
+  <link rel="icon" href="assets/sello.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/modelo.js"></script>
+  <script defer src="js/graficas.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#vista">Ir a los resultados</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#resumen"><img src="assets/sello.svg" width="38" height="42" alt="">Monitor de riesgo</a>
+      <nav aria-label="Secciones">
+        <a href="#resumen">Resumen</a>
+        <a href="#incidentes">Incidentes</a>
+        <a href="#controles">Controles</a>
+        <a href="#escenarios">Escenarios</a>
+      </nav>
+      <div class="tools">
+        <button data-help="guia"><span data-icon="book"></span> Guía</button>
+        <a class="report" target="_blank" rel="noopener" href="../analysis/informe_riesgo_operacional.html">Informe <span data-icon="out"></span></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="heading">
+      <div>
+        <div class="above"><span>Riesgo operacional</span><b>Datos sintéticos</b></div>
+        <h1>Abonos SPEI demorados</h1>
+      </div>
+      <div class="actions" hidden>
+        <label class="select" title="Periodo"><span data-icon="calendar"></span>
+          <select id="year" aria-label="Periodo"></select>
+        </label>
+        <label class="select" title="Identificador de la cuenta receptora"><span data-icon="filter"></span>
+          <select id="channel" aria-label="Tipo de destino"></select>
+        </label>
+        <button class="primary" id="export"><span data-icon="download"></span> Exportar CSV</button>
+      </div>
+    </div>
+    <div role="status" id="status" class="sr"></div>
+    <div id="vista" tabindex="-1">
+      <p class="card">Cargando resultados de R…</p>
+      <noscript>Activa JavaScript para explorar el tablero.</noscript>
+    </div>
+    <footer>
+      <span>Demostración independiente · Sin afiliación con BanCoppel</span>
+      <span>Importes en pesos mexicanos (MXN)</span>
+    </footer>
+  </main>
+  <dialog aria-labelledby="dialogTitle">
+    <div class="dialogHead"><h2 id="dialogTitle"></h2><button id="close" aria-label="Cerrar"><span data-icon="close"></span></button></div>
+    <div id="detail"></div>
+  </dialog>
+  <div id="tooltip" role="tooltip" hidden></div>
+</body>
+</html>

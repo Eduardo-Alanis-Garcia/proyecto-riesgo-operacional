@@ -1,0 +1,189 @@
+/* Informe autocontenido. Colores y tipografía disponibles sin red. */
+@font-face {
+  font-family: Poppins;
+  src: url("../web/assets/poppins-600.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600 750;
+  font-display: swap;
+}
+#title-block-header .title, main h2, main h3, .indicador strong {
+  font-family: Poppins, "Segoe UI", Arial, sans-serif;
+}
+:root {
+  --ro-ink: #122d56;
+  --ro-blue: #0056ab;
+  --ro-muted: #4e647d;
+  --ro-line: #d7e2ef;
+  --ro-gold: #ffcf23;
+  --ro-wash: #f3f7fb;
+}
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: #213754;
+  line-height: 1.65;
+  font-variant-numeric: tabular-nums;
+}
+main { min-width: 0; }
+main p, main li { text-wrap: pretty; }
+main strong, main b { color: var(--ro-ink); }
+#title-block-header {
+  border-top: .35rem solid var(--ro-gold);
+  border-radius: .45rem;
+  background: #0c346f;
+  color: white;
+  padding: clamp(1.35rem, 4vw, 2.4rem);
+  margin-block: .8rem 1.1rem;
+}
+#title-block-header::before {
+  content: "RIESGO OPERACIONAL   /   MEDIOS DE PAGO";
+  color: var(--ro-gold);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .105em;
+  display: block;
+  margin-bottom: 1.25rem;
+}
+#title-block-header .title {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  font-weight: 720;
+  line-height: 1.12;
+  text-wrap: balance;
+  letter-spacing: -.032em;
+  color: white;
+}
+#title-block-header .subtitle {
+  font-size: 1rem;
+  color: #e3edff;
+  font-weight: 450;
+  padding-top: .6rem;
+  margin-bottom: 0;
+}
+#title-block-header .quarto-title-meta { display: none; }
+#TOC { color: var(--ro-muted); }
+#TOC #toc-title {
+  color: var(--ro-ink);
+  font-weight: 700;
+  font-size: .84rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+#TOC ul li a { line-height: 1.35; padding: .36rem 0 .36rem .7rem; }
+#TOC ul li a.active { color: var(--ro-blue) !important; font-weight: 600; }
+main h2 {
+  border-bottom: 1px solid var(--ro-line);
+  color: var(--ro-ink);
+  font-weight: 700;
+  font-size: 1.55rem;
+  margin-top: 2.6rem;
+  padding-bottom: .7rem;
+  text-wrap: balance;
+  letter-spacing: -.02em;
+}
+main .level2:first-of-type h2 { margin-top: 1.4rem; }
+main h2 .header-section-number { color: var(--ro-blue); padding-right: .38rem; }
+main h3 {
+  color: var(--ro-blue);
+  font-size: 1.17rem;
+  line-height: 1.4;
+  margin-top: 1.65rem;
+  font-weight: 650;
+  text-wrap: balance;
+}
+main a { color: var(--ro-blue); text-underline-offset: .18em; }
+main li { margin-bottom: .55rem; }
+main li::marker { color: var(--ro-blue); font-weight: bold; }
+main a:focus-visible, main summary:focus-visible, .tabla-contenedor:focus-visible {
+  outline: 3px solid #ac7200;
+  outline-offset: 3px;
+}
+main blockquote {
+  padding: 1rem 1.15rem;
+  margin: 1.3rem 0;
+  background: #fff8df;
+  border-left: .25rem solid var(--ro-gold);
+  color: var(--ro-ink);
+}
+main blockquote p:last-child, .indicador p:last-child { margin-bottom: 0; }
+.indicadores {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: .8rem;
+  margin: 1.35rem 0;
+}
+.indicador {
+  background: var(--ro-wash);
+  border: 1px solid var(--ro-line);
+  border-radius: .4rem;
+  padding: 1rem;
+  font-size: .85rem;
+  line-height: 1.35;
+  color: var(--ro-muted);
+}
+.indicador strong {
+  display: block;
+  color: var(--ro-blue);
+  font-size: clamp(1.4rem, 2.2vw, 1.88rem);
+  line-height: 1.1;
+  margin: .12em 0 .38em;
+  letter-spacing: -.02em;
+}
+main .tabla-contenedor, main .cell-output-display { max-width: 100%; overflow-x: auto; }
+main table, main table.table {
+  font-size: .88rem;
+  color: #243b56;
+  line-height: 1.46;
+  margin: .5rem 0 1.15rem;
+  width: 100%;
+  border-collapse: collapse;
+  --bs-table-striped-bg: transparent;
+}
+main table thead tr th, main table.table thead th {
+  background: #113d76;
+  border: 0;
+  vertical-align: bottom;
+  font-weight: 600;
+  color: white;
+}
+main table :is(th,td), main table.table :is(th,td) {
+  padding: .62rem .68rem;
+  border-color: var(--ro-line);
+  vertical-align: top;
+}
+main table tbody tr:nth-child(2n) td { background: var(--ro-wash); }
+main table tbody tr td:first-child { font-weight: 600; color: var(--ro-ink); }
+main table tbody tr td[style*="right"] { white-space: nowrap; }
+main figure { margin: .8rem 0 1.5rem; }
+main figcaption { color: var(--ro-muted); font-size: .85rem; line-height: 1.5; }
+main details { margin: .95rem 0; }
+main details summary {
+  color: var(--ro-blue);
+  font-weight: 600;
+  font-size: .88rem;
+}
+main code { font-size: .83em; }
+main code:not(.sourceCode) { color: var(--ro-ink); overflow-wrap: anywhere; }
+main div.sourceCode { background: var(--ro-wash); border: 1px solid var(--ro-line); }
+main pre.sourceCode { font-size: .8rem; line-height: 1.5; }
+main .nota p { color: var(--ro-muted); font-size: .86rem; }
+@media (max-width: 650px) {
+  .indicadores { grid-template-columns: 1fr; gap: .55rem; }
+  .indicador { padding: .72rem .9rem; }
+  .indicador strong { margin: 0 0 .16em; }
+  main table { min-width: 540px; }
+  main section.level2 > table { display: block; min-width: auto; overflow-x: auto; }
+  main h2 { font-size: 1.4rem; }
+}
+@media print {
+  body { font-size: 10.5pt; line-height: 1.42; }
+  #title-block-header, main table thead th, .indicador {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  #TOC, main details.code-fold, .anchorjs-link { display: none; }
+  figure, tr, .indicadores, blockquote { break-inside: avoid; }
+  h2, h3, thead { break-after: avoid; }
+  main table, main table.table { font-size: 8.5pt; }
+  main table :is(th,td), main table.table :is(th,td) { padding: .42rem; }
+  main .tabla-contenedor, main .cell-output-display { overflow: visible; }
+  main section a { text-decoration: none; }
+}

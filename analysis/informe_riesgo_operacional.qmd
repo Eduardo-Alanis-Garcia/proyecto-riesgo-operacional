@@ -1,0 +1,530 @@
+---
+title: "Abonos SPEI demorados"
+subtitle: "Informe de riesgo operacional · Banco simulado · Enero de 2023 a diciembre de 2025"
+lang: es
+format:
+  html:
+    theme: default
+    css: informe.css
+    include-in-header:
+      text: |
+        <link rel="icon" type="image/svg+xml" href="../web/assets/sello.svg">
+    embed-resources: true
+    toc: true
+    toc-title: "En este informe"
+    toc-location: left
+    toc-depth: 2
+    number-sections: true
+    number-depth: 2
+    code-fold: true
+    code-summary: "Ver código R"
+    code-overflow: wrap
+    fig-width: 8.6
+    fig-height: 3.65
+    fig-align: center
+    fig-format: png
+    fig-dpi: 150
+    grid:
+      body-width: 855px
+      sidebar-width: 260px
+      margin-width: 110px
+      gutter-width: 1.5rem
+execute:
+  echo: true
+  cache: false
+  error: false
+editor: source
+---
+
+```{r}
+#| label: cargar-analisis
+#| include: false
+
+# Desde el directorio del informe. R en Windows puede heredar una
+# configuración regional que no reconozca caracteres españoles.
+if (.Platform$OS.type == "windows" && !l10n_info()[["UTF-8"]]) {
+  invisible(Sys.setlocale("LC_CTYPE", ".UTF-8"))
+}
+source("analisis_riesgo_operacional.R", local = TRUE, encoding = "UTF-8")
+r <- ejecutar(raiz = "..")
+
+# El análisis, los controles y los escenarios provienen del mismo motor
+# que publica las cifras del tablero. Aquí sólo se prepara la lectura.
+e <- r$eventos
+s <- r$resumen
+p <- r$pareto
+a <- r$anual
+m <- r$mensual
+h <- r$canales
+q <- r$calidad
+b <- r$escenarios
+tend <- r$tendencia
+on <- r$controles[r$controles$control, ]
+off <- r$controles[!r$controles$control, ]
+base <- b[b$nombre == "Actual", ]
+mejora <- b[b$nombre == "Refuerzo", ]
+estres <- b[b$nombre == "Estr\u00e9s", ]
+stopifnot(nrow(base) == 1, nrow(mejora) == 1, nrow(estres) == 1)
+evitable <- base$esperada - mejora$esperada
+corte <- which(p$acumulado >= 80)[1]
+alto <- which.max(h$tasa)
+pico <- which.max(m$tasa)
+ultimo <- nrow(a)
+mx <- function(x, d = 0L) formatC(x, format = "f", digits = d, big.mark = ",", decimal.mark = ".")
+porc <- function(x, d = 1L) paste0(mx(x, d), "%")
+mon <- function(x, d = 0L) paste0("$", mx(x, d))
+dif <- function(x, d = 1L) paste0(ifelse(x > 0, "+", ""), mx(x, d))
+tabla <- function(df, alineacion = c("l", rep("r", ncol(df) - 1))) {
+  cuerpo <- knitr::kable(df, format = "html", align = alineacion, escape = TRUE,
+                        row.names = FALSE, table.attr = 'class="tabla-ro"')
+  knitr::asis_output(paste0('<div class="tabla-contenedor" tabindex="0">', cuerpo, '</div>'))
+}
+azul <- "#005CB9"
+tinta <- "#103771"
+oro <- "#A96100"
+rojo <- "#B13548"
+gris <- "#465F76"
+trama <- "#D7E3EF"
+lienzo <- function(mar) {
+  par(mar = mar, mgp = c(2.4, .58, 0), las = 1, bty = "n", tcl = 0,
+      cex.axis = .91, col.axis = gris, fg = tinta, family = "sans")
+}
+```
+
+## Resumen ejecutivo {#resumen}
+
+**Decisión propuesta para el banco simulado.** Probar durante 90 días un esquema de alertas y conciliación para los abonos pendientes. Empezar por **`r p$causa[1]`**, que concentra `r porc(p$porcentaje[1])` del costo de atención. Antes de ampliar el piloto, comprobar que disminuyan las demoras sin aumentar los abonos duplicados.
+
+:::: {.indicadores}
+::: {.indicador}
+**`r mx(s$incidentes)`**
+Incidentes en 36 meses
+:::
+::: {.indicador}
+**`r mx(s$operaciones)`**
+Abonos demorados
+:::
+::: {.indicador}
+**`r mon(s$costo / 1e6, 2)` M**
+Costo operativo en MXN
+:::
+::::
+
+- **Frecuencia.** Por cada millón de transferencias recibidas se registraron `r mx(s$tasa, 2)` incidentes. Un incidente puede retrasar muchos abonos.
+- **Respuesta.** Se detectó el `r porc(s$oportunos)` de los incidentes en 15 minutos o menos. La diferencia entre episodios con y sin monitoreo automático fue de `r dif(on$oportunos - off$oportunos)` puntos porcentuales. Esta asociación depende del diseño de la simulación.
+- **Presupuesto.** Con los supuestos de [refuerzo](#escenarios), el costo medio anual bajaría en **`r mon(evitable)`** antes de gastos de implantación. Esa cifra es el máximo que convendría gastar al año si todo el ahorro fuera realizable. El piloto debe validar los beneficios.
+
+> **Alcance.** Demostración independiente, sin afiliación con BanCoppel. El episodio de abril de 2025 y las referencias públicas se identifican expresamente. Todos los indicadores, gráficos, costos y escenarios corresponden a un banco ficticio. Los importes se expresan en pesos mexicanos (MXN).
+
+## El caso y su contexto {#contexto}
+
+### ¿Qué sucede cuando el dinero tarda en aparecer?
+
+Quien recibe una transferencia por el Sistema de Pagos Electrónicos Interbancarios (SPEI) espera poder disponer del saldo. Una diferencia entre el registro de la transferencia y el abono en la cuenta puede dejarle temporalmente sin fondos disponibles. El banco necesita identificar los pagos pendientes, conciliar las instrucciones con sus registros y asegurar que cada abono se aplique una sola vez.
+
+En este caso, el **riesgo operacional** es que una falla de tecnología o del proceso de actualización afecte el servicio y genere costos de respuesta. El impacto para el cliente puede existir incluso si al final recupera toda la disponibilidad del dinero.
+
+### Casos que describe el documento
+
+El [informe financiero de BanCoppel del segundo trimestre de 2025](https://www.bancoppel.com/pdf/2T2025_15082025_version_definitiva_compressed.pdf#page=47) distingue cuatro eventos relevantes y cinco tecnológicos. Se conservan las letras del documento y su paginación impresa. Las familias de riesgo son una lectura analítica de los hechos.
+
+::: {.tabla-contenedor tabindex="0"}
+| Página y caso | Hecho comunicado | Riesgo principal |
+|:--|:--|:--|
+| 46 · A | Accidente mortal de un contratista durante trabajos en un elevador y evacuación del inmueble | Seguridad de personas, terceros y continuidad |
+| 47 · B | Entrega tardía de 123 oficios tras la evacuación | Ejecución de procesos y posible consecuencia legal |
+| 47 · C | Asalto en una sucursal con sustracción de efectivo | Fraude externo |
+| 47 · D | Falla de climatización e intervención del proveedor sin autorización | Infraestructura y gestión de proveedores |
+| **48 · A** | **Abonos SPEI pendientes durante una actualización del sistema central** | **Falla de sistemas y gestión de cambios** |
+| 48 · B | Saturación del servicio E-global con afectaciones a tarjetas | Disponibilidad de servicios de terceros |
+| 48 · C | Interrupción del SPEI en aplicación y banca por internet por pérdida de conectividad | Continuidad tecnológica |
+| 48 · D | Error en el desbloqueo de cuentas para el cobro de un préstamo de nómina | Procesamiento de operaciones |
+| 49 · E | Falta de fondos al momento del cobro por desfase entre procesos por lotes | Secuencia de ejecución de la cobranza |
+:::
+
+El documento también menciona fraudes internos y externos, faltantes de sucursal, aclaraciones de tarjetas y contingencias legales (pp. 46 y 50). Los dos primeros casos de la tabla comparten un origen. Contar las filas como eventos estadísticamente independientes duplicaría parte del riesgo.
+
+**Por qué abonos pendientes.** Es fácil distinguir un episodio, los pagos que afecta y los recursos que cuesta atenderlo. La interrupción de la aplicación del caso C es un evento distinto. El caso A identifica una causa técnica y cuantifica las operaciones pendientes, lo que permite enseñar la diferencia entre frecuencia, severidad y dinero demorado.
+
+### Hecho público y límites de la evidencia
+
+El [caso tecnológico A, página impresa 48](https://www.bancoppel.com/pdf/2T2025_15082025_version_definitiva_compressed.pdf#page=49), reporta **4,147 operaciones pendientes por 5.08 millones de pesos**. Una actualización de la base de datos central dejó una réplica recuperando registros. Control Operativo identificó inconsistencias el 25 de abril de 2025 a las 23:00 y las reportó a Sistemas el 28 de abril a las 14:00.
+
+Entre ambas marcas transcurrieron **63 horas**. El informe no aporta el inicio, la hora de abono de cada operación ni la pérdida contable del episodio. Las 63 horas describen el intervalo entre identificación y reporte. Los 5.08 millones corresponden al valor de las transferencias pendientes.
+
+**Controles documentados.** El banco esperó a que concluyera la actualización para conciliar antes de abonar. También comunicó la actualización de la arquitectura de procesos y la revisión prevista de los cambios tecnológicos. Una pregunta para auditoría sería si las alertas sobre rezago de réplica y la escalación fuera de horario funcionaban conforme al procedimiento. Con este documento se desconoce la respuesta.
+
+### Clasificación y alcance normativo
+
+Por el origen tecnológico, la categoría de referencia es la de incidencias del negocio y fallos de sistemas del [anexo 12-A de la Circular Única de Bancos, sección II, numeral 6](https://dof.gob.mx/abrirPDF.php?anio=2020&archivo=19112020-MAT.pdf&repo=repositorio%2F#page=86), afín a [Basilea OPE25](https://www.bis.org/committees/bcbs/basel-framework/standard/ope/25/inforce/2023-01-01/published/2020-06-05). El expediente interno debería relacionar consecuencias de un mismo origen y mantener separados los importes y fechas de pérdidas y recuperaciones, de acuerdo con la lógica de la sección I. La clasificación propuesta no acredita que se haya registrado una pérdida.
+
+Las [reglas 19.ª y 20.ª de la Circular 14/2017 del Banco de México](https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-14-2017/%7BA06FBFEE-06BB-F249-32FC-25B334B2A744%7D.pdf#page=111) distinguen acreditación del pago y confirmación del abono. Para evaluar cumplimiento habría que revisar la versión aplicable en la fecha de cada orden, su tipo, monto, horario y marcas de tiempo. El análisis por incidente no permite dictaminarlo. Los 15 minutos de detección son un objetivo didáctico interno.
+
+## Datos y método {#datos}
+
+El objetivo es orientar la primera intervención operativa y establecer cómo evaluarla. Cuatro preguntas organizan el análisis.
+
+1. ¿Cómo cambia la frecuencia una vez considerado el volumen recibido?
+2. ¿Qué causas y tipos de destino concentran la afectación o el costo?
+3. ¿Los incidentes con monitoreo se detectan antes?
+4. ¿Cuánto podría variar el costo anual si cambia el número de incidentes o su gravedad?
+
+### Fuentes y unidad de observación
+
+```{r}
+#| label: contexto-publico
+# Solo para contrastar escala. La serie nunca se pasa al generador ni al tablero.
+oficial <- leer_csv("../data/reference/banxico_cf949_bancoppel.csv")
+stopifnot(identical(oficial$mes, meses_spei), all(oficial$operaciones > 0),
+          all(oficial$mdp > 0))
+abril <- oficial[oficial$mes == "2025-04", ]
+```
+
+Como contexto de escala, el [cuadro CF949 del Banco de México](https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF949&locale=es) registra para BanCoppel en abril de 2025 [`r mx(abril$operaciones)` transferencias recibidas](https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF406493,CF949,397&versionSerie=LA-MAS-RECIENTE&l=es) por [`r mx(abril$mdp, 2)` millones de pesos](https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF406492,CF949,396&versionSerie=LA-MAS-RECIENTE&l=es). Los agregados públicos no vinculan cada demora con su causa, su monitoreo y su costo. Mezclarlos con demoras ficticias produciría tasas sin una población común.
+
+La simulación usa dos tablas relacionadas por **mes y tipo de destino**.
+
+- **Exposición.** Cada una de `r mx(nrow(r$exposicion))` filas contiene el total de transferencias recibidas, incluidas las demoradas. El campo `canal` identifica la cuenta de destino mediante CLABE, tarjeta o celular. Una operación se asigna a una sola combinación.
+- **Incidentes.** Cada fila válida representa un episodio de demora asignado a un único destino. Las transferencias afectadas se agrupan en ese episodio. Un mismo cliente podría aparecer en varias operaciones. El conjunto no identifica personas ni permite contarlas.
+
+La semilla `r r$meta$semilla` permite repetir el experimento. La simulación vincula el volumen con la frecuencia y la causa con el tamaño del lote y la duración. El monitoreo se asigna por incidente y condiciona la detección. La especificación completa del generador está en `data/dictionary/supuestos.md` y en el [código reproducible](#reproducibilidad). El detalle de las fuentes está en `docs/fuentes.md`.
+
+### Calidad y conciliación
+
+De `r mx(q$filas)` registros brutos, se excluyeron `r mx(q$duplicados)` duplicados exactos. Se encontraron `r mx(q$faltantes)` celdas esenciales ausentes. Si falta un dato esencial, el proceso se detiene para revisarlo y evita imputar un costo cero. Quedaron **`r mx(q$validos)` incidentes**.
+
+```{r}
+#| label: validacion
+# Pruebas cruzadas del informe contra las tablas que usa el tablero.
+stopifnot(nrow(e) == q$filas - q$duplicados, !anyDuplicated(e$id),
+          all(e$t_deteccion <= e$minutos),
+          sum(r$exposicion$total) == s$exposicion,
+          sum(e$operaciones) == s$operaciones,
+          abs(sum(e$costo) - s$costo) < 0.01,
+          abs(sum(p$costo) - s$costo) < 0.01)
+```
+
+Se conservaron `r mx(q$atipicos)` costos por encima del tercer cuartil más 1.5 veces el rango intercuartílico. Este criterio marca extremos para investigar. Eliminarlos automáticamente reduciría el peso de los incidentes graves en la simulación anual.
+
+## Frecuencia y tendencia {#frecuencia}
+
+En los 36 meses se recibieron `r mx(s$exposicion)` transferencias. La **frecuencia ajustada por volumen** divide los incidentes entre el total recibido y multiplica por un millón. La **afectación** sustituye los incidentes por abonos demorados y usa una escala de diez mil. Para agregar varios meses se suman primero los numeradores y denominadores, de modo que cada operación reciba el mismo peso.
+
+```{r}
+#| label: anual
+tabla(data.frame(
+  Año = a$anio, Recibidas = mx(a$exposicion), Incidentes = mx(a$incidentes),
+  "Por millón" = mx(a$tasa, 2), Demoradas = mx(a$operaciones),
+  "Por 10 mil" = mx(a$afectados, 2), "Costo MXN" = mon(a$costo),
+  check.names = FALSE
+))
+```
+
+Entre 2024 y 2025 se registraron **`r mx(a$incidentes[3] - a$incidentes[2])` incidentes adicionales**. Las transferencias recibidas crecieron `r porc(100 * (a$exposicion[3] / a$exposicion[2] - 1))`. En consecuencia, la frecuencia por millón pasó de `r mx(a$tasa[2], 2)` a `r mx(a$tasa[3], 2)`. Mirar únicamente el conteo habría ocultado esta diferencia.
+
+```{r}
+#| label: fig-tasa
+#| fig-cap: "Incidentes mensuales por millón de transferencias recibidas. La línea discontinua marca el umbral rojo propuesto. Cada punto es un mes del banco simulado."
+#| fig-alt: "Tasa de 2023 a 2025, con oscilaciones mensuales y varios repuntes por encima del umbral rojo."
+lienzo(c(2.6, 2.6, 1.25, 1.5))
+mes <- seq_len(nrow(m))
+critico <- r$umbrales$tasa$rojo
+tope <- ceiling(max(m$tasa, critico) + .25)
+plot(mes, m$tasa, type = "n", axes = FALSE, ylim = c(0, tope), xlab = "", ylab = "")
+abline(h = 0:tope, col = trama)
+abline(v = c(12.5, 24.5), col = trama, lty = 3)
+abline(h = critico, col = rojo, lwd = 1.6, lty = 2)
+axis(1, at = seq(1, 36, 6), labels = c("Ene 23", "Jul 23", "Ene 24", "Jul 24",
+                                      "Ene 25", "Jul 25"), col = NA)
+axis(2, at = 0:tope, col = NA)
+lines(mes, m$tasa, lwd = 2.5, col = azul)
+points(mes, m$tasa, pch = ifelse(m$tasa >= critico, 17, 16),
+       cex = ifelse(m$tasa >= critico, 1.25, .8),
+       col = ifelse(m$tasa >= critico, rojo, azul))
+text(pico, m$tasa[pico], mx(m$tasa[pico], 2), pos = 3, col = tinta, font = 2)
+```
+
+El máximo ocurrió en **`r m$mes[pico]`**, con `r mx(m$tasa[pico], 2)` incidentes por millón. Se alcanzó el umbral rojo en `r sum(m$tasa >= r$umbrales$tasa$rojo)` de los `r nrow(m)` meses. Para investigar estos picos convendría cruzar el calendario de cambios, los avisos de proveedores y los volúmenes de la cola de abonos.
+
+### ¿Persiste la tendencia al ajustar la mezcla?
+
+Se ajustó una regresión **cuasi-Poisson** a los conteos de cada combinación de mes y destino, incluidos los ceros. El logaritmo de las transferencias recibidas entra como término fijo de exposición (*offset*). El modelo incorpora tiempo en años, destino y mes del calendario. Así compara la tasa de dos meses equivalentes separados por un año para un mismo destino.
+
+La razón anual estimada fue **`r mx(tend$razon, 3)`** con intervalo de confianza de 95% de `r mx(tend$inferior, 3)` a `r mx(tend$superior, 3)`. Equivale a una variación de `r dif(100 * (tend$razon - 1))`% anual. Se usó una varianza robusta agrupada por los 36 meses, con corrección CR1 y referencia t de 35 grados de libertad, porque los destinos pueden compartir variaciones de carga dentro del mes. La dispersión de Pearson fue `r mx(tend$dispersion, 2)`, cercana a uno.
+
+El generador ya supone una reducción anual del 15% en la intensidad de incidentes. El ajuste permite comprobar si el patrón puede recuperarse de una muestra ruidosa. Hay sólo tres repeticiones de cada mes calendario y no se modela dependencia entre meses. El intervalo describe el experimento sintético, sin atribuir la tendencia a un control concreto.
+
+### Destino de los abonos
+
+```{r}
+#| label: destinos
+tabla(data.frame(
+  Destino = h$canal, Recibidas = mx(h$exposicion), Incidentes = mx(h$incidentes),
+  "Por millón" = mx(h$tasa, 2), Demoradas = mx(h$operaciones),
+  "Por 10 mil" = mx(h$afectados, 2), "Costo MXN" = mon(h$costo),
+  check.names = FALSE
+))
+```
+
+**`r h$canal[alto]`** registró la mayor tasa de incidentes. **`r h$canal[which.max(h$costo)]`** acumuló el mayor costo y `r porc(100 * h$operaciones[which.max(h$costo)] / s$operaciones)` de los abonos demorados. El primer resultado orienta la revisión de la recurrencia. El segundo orienta la asignación de personal de respuesta. Las intensidades de origen y los tamaños de lote difieren por diseño entre destinos.
+
+## Severidad y concentración {#severidad}
+
+### ¿Cuánto cuesta atender un incidente?
+
+El valor total de los abonos demorados fue de **`r mon(s$monto, 2)`**. Por separado, el costo operativo modelado sumó **`r mon(s$costo, 2)`**. Para estimarlo se asignan 480 pesos de movilización por episodio, 365 por hora de trabajo de una persona y 56 por contacto de atención. Son supuestos de costeo de recursos. Las horas de trabajo pueden corresponder a personal ya contratado y, por ello, no todo el costo sería un desembolso adicional.
+
+::: {.nota}
+Un episodio que requiere dos horas-persona y cinco contactos costaría 480 + 365 × 2 + 56 × 5 = **1,490 pesos**, cualquiera que fuera el principal de las transferencias.
+:::
+
+```{r}
+#| label: distribucion
+campos <- list(e$operaciones, e$minutos, e$t_deteccion, e$monto, e$costo)
+resumir <- function(f) mx(vapply(campos, f, numeric(1)), 1)
+tabla(data.frame(
+  "Por incidente" = c("Abonos demorados", "Duración (min)", "Detección (min)",
+                      "Monto demorado (MXN)", "Costo (MXN)"),
+  Media = resumir(mean), Mediana = resumir(median),
+  P95 = resumir(function(x) cuantil(x, .95)),
+  P99 = resumir(function(x) cuantil(x, .99)),
+  Máximo = resumir(max), check.names = FALSE
+))
+```
+
+La mitad de los incidentes costó hasta **`r mon(median(e$costo), 2)`**. El promedio fue de `r mon(s$severidad, 2)` porque unos pocos episodios exigieron más trabajo y atención. El percentil 95 (P95) sitúa el costo que aproximadamente un 5% de los episodios supera. Los cuantiles se interpolan entre observaciones, por lo que pueden aparecer fracciones en variables de conteo.
+
+```{r}
+#| label: fig-severidad
+#| fig-cap: "Costo operativo por incidente, en pesos. El eje horizontal es logarítmico para mostrar al mismo tiempo los episodios habituales y los más caros."
+#| fig-alt: "Distribución acumulada de costos. La curva sube pronto y se aplana a medida que los costos se vuelven más altos."
+lienzo(c(2.8, 3.4, 1, 1.7))
+marcas <- c(500, 1000, 2000, 5000, 10000, 20000, 50000)
+valores <- sort(e$costo)
+plot(valores, 100 * seq_along(valores) / length(valores), type = "n",
+     log = "x", xlim = range(marcas, valores), ylim = c(0, 100),
+     axes = FALSE, xlab = "", ylab = "")
+abline(h = seq(0, 100, 25), col = trama)
+axis(1, at = marcas, labels = mon(marcas), col = NA)
+axis(2, at = seq(0, 100, 25), labels = porc(seq(0, 100, 25), 0), col = NA)
+lines(valores, 100 * seq_along(valores) / length(valores), type = "s",
+      col = azul, lwd = 2.6)
+umbrales <- c(median(e$costo), s$p95)
+segments(umbrales, 0, umbrales, c(50, 95), col = oro, lwd = 1.5, lty = 2)
+points(umbrales, c(50, 95), pch = 16, cex = 1.3, col = oro)
+text(umbrales, c(50, 88), paste(c("Mediana", "P95"), mon(umbrales)),
+     col = tinta, font = 2, pos = 4, cex = .92)
+```
+
+### Pareto de causas
+
+Ordenar las causas por **costo total** ayuda a elegir el primer problema que conviene resolver. Cada barra mide la parte del costo atribuible a una causa. Los puntos indican el porcentaje que se alcanza al sumar esa causa y todas las anteriores.
+
+```{r}
+#| label: fig-pareto
+#| fig-cap: "Concentración del costo por causa. La referencia del 80% es una ayuda para priorizar, sin asumir que se cumpla una proporción fija de causas."
+#| fig-alt: "La réplica rezagada encabeza el costo y las cuatro primeras causas en conjunto superan el ochenta por ciento."
+#| fig-height: 4.05
+lienzo(c(2.6, 11.1, .85, 1.7))
+y <- rev(seq_len(nrow(p)))
+plot(0, 0, type = "n", xlim = c(0, 100), ylim = c(.45, max(y) + .5),
+     axes = FALSE, xlab = "", ylab = "")
+abline(v = seq(0, 100, 20), col = trama)
+abline(v = 80, col = gris, lty = 2)
+axis(1, at = seq(0, 100, 20), labels = porc(seq(0, 100, 20), 0), col = NA)
+axis(2, at = y, labels = p$causa, col = NA, cex.axis = .88)
+rect(0, y - .23, p$porcentaje, y + .23, border = NA,
+     col = ifelse(y == max(y), tinta, azul))
+lines(p$acumulado, y, type = "o", col = oro, pch = 16, lwd = 2, cex = 1.15)
+text(p$porcentaje, y, porc(p$porcentaje), pos = ifelse(y == max(y), 2, 4),
+     col = ifelse(y == max(y), "white", tinta), font = 2, cex = .89)
+```
+
+```{r}
+#| label: causas
+tabla(data.frame(
+  Causa = p$causa, Incidentes = mx(p$incidentes), Demoradas = mx(p$operaciones),
+  "Media MXN" = mon(p$severidad), "Costo MXN" = mon(p$costo),
+  "Acumulado" = porc(p$acumulado), check.names = FALSE
+))
+```
+
+Se necesitan `r corte` de `r nrow(p)` causas para superar el 80% del costo. **`r p$causa[which.max(p$incidentes)]`** fue la más frecuente, mientras que **`r p$causa[1]`** encabezó el costo con `r mon(p$severidad[1])` por episodio en promedio. El modelo asigna a esta última una recuperación más larga y un mayor flujo de abonos afectados.
+
+## Controles y alertas {#controles}
+
+### ¿Ayuda el monitoreo automático?
+
+En el banco simulado, `control` indica si había monitoreo automático al inicio de la incidencia. `t_deteccion` mide los minutos hasta descubrirla y `minutos` mide el tiempo hasta normalizar todo el lote. Un episodio detectado a tiempo todavía puede tardar en resolverse.
+
+```{r}
+#| label: control
+g <- r$controles
+tabla(data.frame(
+  Monitoreo = ifelse(g$control, "Activo", "Inactivo"),
+  Incidentes = mx(g$incidentes), "Detección (min)" = mx(g$deteccion, 1),
+  "En ≤15 min" = porc(g$oportunos), "Duración (min)" = mx(g$duracion, 1),
+  "Costo MXN" = mon(g$severidad), check.names = FALSE
+))
+```
+
+Los tiempos y costos de la tabla son medias por incidente. Con monitoreo, la detección tardó `r mx(off$deteccion - on$deteccion, 1)` minutos menos en promedio y el costo medio fue `r mon(off$severidad - on$severidad)` menor. El generador fija medianas de detección de 6 y 26 minutos según haya monitoreo o no. La causa, el destino y el periodo también influyen en la cobertura. La diferencia entre grupos **no estima el ahorro causal** de instalar el control.
+
+El porcentaje de cobertura se calcula sobre los incidentes observados. Harían falta horas de servicio u operaciones expuestas con y sin monitoreo para comparar la prevención de incidentes. Como se desconoce la frecuencia sin ningún control, tampoco se estima un riesgo inherente. El escenario actual representa el riesgo residual bajo la mezcla simulada de controles.
+
+### ¿Cuándo escalar?
+
+Un **KRI** es una señal de exposición o deterioro del riesgo. Un **KPI** describe el desempeño de la respuesta. Aquí se propone revisar los cuatro indicadores cada mes y usar el mismo criterio para comparar periodos agregados. Los cortes son ilustrativos. Se activan en el límite indicado, con prioridad del rojo. La clasificación usa los valores completos antes de redondear.
+
+```{r}
+#| label: umbrales
+indicador <- function(k, nombre, porcentaje = FALSE) {
+  regla <- r$umbrales[[k]]
+  mayor <- regla$sentido == "alto"
+  valor <- s[[k]]
+  signo <- if (mayor) "≥ " else "≤ "
+  cruza <- function(x) if (mayor) valor >= x else valor <= x
+  formato <- function(x) if (porcentaje) porc(x, 2) else mx(x, 2)
+  data.frame(
+    Indicador = nombre, Periodo = formato(valor),
+    Amarillo = paste0(signo, formato(regla$amarillo)),
+    Rojo = paste0(signo, formato(regla$rojo)),
+    Estado = if (cruza(regla$rojo)) "Rojo" else if (cruza(regla$amarillo)) "Amarillo" else "Verde"
+  )
+}
+tabla(rbind(
+  indicador("tasa", "KRI · Incidentes por millón"),
+  indicador("afectados", "KRI · Abonos demorados por 10 mil"),
+  indicador("oportunos", "KPI · Detección en 15 min o menos", TRUE),
+  indicador("cobertura", "KPI · Monitoreo activo al inicio", TRUE)
+))
+```
+
+- **Verde.** Continuar el seguimiento y revisar las excepciones graves por separado.
+- **Amarillo.** Operaciones revisa las causas, asigna responsable y fecha de corrección en el siguiente ciclo semanal.
+- **Rojo.** Escalar de inmediato a Operaciones, Tecnología y Riesgos para valorar contingencia, comunicación y medidas correctivas.
+
+Los semáforos sirven para administrar la cartera de incidentes. Una interrupción o un abono pendiente requiere atención en tiempo real bajo los procedimientos aplicables, aunque la tasa mensual siga en verde. Para uso real, la unidad de riesgos tendría que calibrar los límites con tolerancias aprobadas, costo del error, capacidad de respuesta y falsas alarmas históricas.
+
+## Escenarios anuales {#escenarios}
+
+### ¿Qué presupuesto podría requerir la respuesta?
+
+El último año completo aporta `r mx(a$incidentes[ultimo])` episodios y un costo medio de `r mon(a$severidad[ultimo], 2)` por episodio. Se fija 2025 como referencia para evitar mezclar niveles de monitoreo de años anteriores. La simulación compara doce meses hipotéticos con el mismo alcance de servicio.
+
+1. En cada año simulado se sortea un número de incidentes con distribución de Poisson. Su media es el conteo base multiplicado por el factor de frecuencia.
+2. Se extrae al azar, con reemplazo, un costo de 2025 por cada incidente. Se aplica el factor de severidad y se suman los costos del año. Así se conserva la asimetría observada sin imponer una distribución paramétrica a la severidad.
+3. Se repite el ejercicio **`r mx(r$meta$simulaciones)` veces por escenario**, con semilla `r r$meta$semilla_mc`. El P99 es el nivel que alrededor de un año de cada cien excedería bajo los supuestos del modelo.
+
+La **pérdida esperada** se aproxima por el costo económico medio anual, calculado como frecuencia esperada por costo medio. La **inesperada** se define para este ejercicio como P99 menos la esperada. Es una medida de variabilidad anual y no implica un requerimiento de capital o reserva.
+
+```{r}
+#| label: escenarios-anuales
+tabla(data.frame(
+  Escenario = b$nombre, "Frecuencia ×" = mx(b$frecuencia, 2),
+  "Severidad ×" = mx(b$severidad, 2),
+  Esperada = mon(b$esperada), P95 = mon(b$p95), P99 = mon(b$p99),
+  Inesperada = mon(b$inesperada), check.names = FALSE
+))
+```
+
+```{r}
+#| label: fig-escenarios
+#| fig-cap: "Costo operativo anual en miles de pesos. El tramo horizontal va desde la media hasta el P99. La marca central es el P95."
+#| fig-alt: "El costo previsto es menor con el refuerzo y mayor bajo estrés. Las tres marcas de cada escenario muestran media, P95 y P99."
+#| fig-height: 2.95
+lienzo(c(2.3, 5, 2.65, 1.6))
+y <- rev(seq_len(nrow(b)))
+ticks <- pretty(c(0, b$p99 / 1000), n = 7)
+plot(0, 0, type = "n", xlim = range(ticks), ylim = c(.55, max(y) + .5),
+     axes = FALSE, xlab = "", ylab = "")
+abline(v = ticks, col = trama)
+axis(2, at = y, labels = b$nombre, col = NA)
+axis(1, at = ticks, labels = mx(ticks), col = NA)
+segments(b$esperada / 1000, y, b$p99 / 1000, y, col = "#83A9D8", lwd = 4)
+points(b$esperada / 1000, y, pch = 16, col = azul, cex = 1.5)
+points(b$p95 / 1000, y, pch = 15, col = oro, cex = 1.25)
+points(b$p99 / 1000, y, pch = 17, col = rojo, cex = 1.35)
+legend("top", legend = c("Media", "P95", "P99"), pch = c(16, 15, 17),
+       col = c(azul, oro, rojo), horiz = TRUE, inset = c(0, -.32), xpd = NA,
+       bty = "n", text.col = tinta, cex = .9)
+```
+
+**Interpretación para decidir.** El refuerzo supone reducir 10% los incidentes mediante pruebas de cambios y 20% su costo medio mediante detección y resolución tempranas. Los factores se multiplican y el costo esperado cae `r porc(100 * evitable / base$esperada, 0)`. El punto de equilibrio sería **`r mon(evitable)` al año**, si todo ese costo fuera evitable. Si sólo pudiera evitarse la mitad, bajaría a `r mon(evitable / 2)`. En estrés, con 30% más episodios y 25% más costo por incidente, el P99 alcanzaría `r mon(estres$p99)`.
+
+**Comprobación numérica.** En el escenario actual, la media de Monte Carlo fue `r mon(base$media_simulada, 2)` frente a una esperanza analítica de `r mon(base$esperada, 2)`. El error estándar teórico de la media simulada fue `r mon(base$error_mc, 2)`, obtenido de la varianza de una suma Poisson compuesta. Este error mide la precisión de la media por el número de simulaciones. No cuantifica el error del P99 ni la incertidumbre de los supuestos.
+
+**Límite del escenario.** El modelo anual supone frecuencia independiente de severidad, costos independientes y parámetros fijos. La simulación omite choques comunes entre meses y no extrapola costos individuales más allá del máximo de la muestra escalado por el factor de severidad. Una falla sistémica podría superar esta cola. El ejercicio es una comparación condicionada, sin probabilidades asignadas a cada escenario.
+
+## Plan de mitigación {#plan}
+
+Las acciones siguen la gestión de cambios y de tecnología de los [principios 7 y 10 del Comité de Basilea](https://www.bis.org/publications/fsi-summary-principles-sound-management-operational-risk-psmor-executive-summary). El objetivo es detectar y conciliar antes, protegiendo la integridad de los saldos.
+
+::: {.tabla-contenedor tabindex="0"}
+| Plazo y responsable | Acción propuesta | Evidencia para decidir |
+|:--|:--|:--|
+| Días 1–30 · Medios de Pago y Tecnología | Vincular cada instrucción con su abono o devolución, alertar por rezago de réplica y antigüedad de la cola, y probar el aviso a la guardia fuera de horario. | Bitácora con tiempos de inicio, detección, reporte, regularización y conciliación. Revisar a diario los casos sin cierre. |
+| Días 31–60 · Gestión de cambios | Ensayar actualizaciones con carga de fin de mes, fijar criterios de suspensión y probar la reversión antes de liberar cambios. | Acta de prueba, responsables de aprobación y conciliación completa de una muestra de órdenes. |
+| Días 61–90 · Riesgos y Operaciones | Evaluar el piloto por grupos de destino y periodo. Mantener los controles existentes en todos los grupos. | Comparar tasas, detección, costos, abonos duplicados y falsas alarmas con la línea base y un grupo comparable. |
+| Al cierre · Finanzas y comité de riesgos | Separar los gastos evitables del tiempo de personal reasignable. Evaluar el costo anual equivalente del refuerzo. | Decidir si ampliar, ajustar o prolongar la prueba y registrar los supuestos. |
+:::
+
+**Criterio inicial del piloto.** Buscar detección oportuna superior al `r porc(r$umbrales$oportunos$amarillo, 0)` y monitoreo activo en más del `r porc(r$umbrales$cobertura$amarillo, 0)` de los incidentes, sin abonos duplicados atribuibles al cambio. Revisar individualmente las discrepancias y ampliar el periodo de observación si hubo pocos eventos para comparar tasas. El equipo de cumplimiento debe evaluar las obligaciones de aviso según las circunstancias del incidente.
+
+### Limitaciones y conclusión
+
+Los datos sintéticos no permiten estimar la incidencia real de BanCoppel. Tampoco cuantifican la espera individual, el perjuicio al cliente, el deterioro reputacional, el costo financiero, las sanciones o las recuperaciones. En una implantación real habría que conciliar los episodios con la operación, la contabilidad y el registro de aclaraciones, y verificar que las causas se asignen sin duplicar un evento de origen común.
+
+**La prioridad en esta muestra es el rezago de réplica.** Resolverlo tiene el mayor potencial por costo concentrado. En paralelo, el destino por celular merece una revisión de frecuencia por volumen. El resultado útil del piloto será establecer si el banco consigue reducir demoras y trabajo de recuperación sin comprometer la exactitud de los abonos.
+
+## Diccionario de datos {#diccionario}
+
+La tabla muestra los campos de las bases de incidentes y exposición. Las variables nuevas del archivo procesado se identifican con la tabla `eventos`. Las definiciones de los agregados, indicadores y escenarios se conservan en `data/dictionary/diccionario.csv`.
+
+```{r}
+#| label: diccionario-datos
+dic <- leer_csv("../data/dictionary/diccionario.csv")
+dic <- dic[dic$tabla %in% c("incidentes / eventos", "eventos", "exposicion"), ]
+tabla(data.frame(
+  Origen = ifelse(dic$tabla == "incidentes / eventos", "Ambas bases de incidentes", dic$tabla),
+  Campo = dic$campo, Tipo = dic$tipo, Unidad = dic$unidad, Significado = dic$descripcion
+), rep("l", 5))
+```
+
+## Código y reproducción {#reproducibilidad}
+
+Desde la raíz del proyecto, `Rscript analysis/analisis_riesgo_operacional.R` recrea los datos y las exportaciones. El comando `quarto render analysis/informe_riesgo_operacional.qmd` ejecuta el mismo motor al generar este documento. Ambos regeneran los archivos sintéticos de entrada. Para analizar las entradas ya guardadas, se puede invocar `ejecutar(raiz = "..", regenerar = FALSE)` desde la carpeta `analysis`.
+
+```{r}
+#| eval: false
+#| code-fold: false
+# En una sesión de R situada en analysis/
+if (.Platform$OS.type == "windows" && !l10n_info()[["UTF-8"]]) {
+  invisible(Sys.setlocale("LC_CTYPE", ".UTF-8"))
+}
+source("analisis_riesgo_operacional.R", local = TRUE, encoding = "UTF-8")
+r <- ejecutar(raiz = "..")
+```
+
+La siguiente copia se lee directamente del script en cada renderizado. Los bloques desplegables de las secciones anteriores muestran las transformaciones para presentar los resultados.
+
+```{r}
+#| label: codigo-motor
+#| eval: false
+#| code-summary: "Ver el análisis completo en R"
+#| code: !expr readLines("analisis_riesgo_operacional.R", encoding = "UTF-8")
+```
+
+::: {.nota}
+Entorno de esta ejecución · R `r getRversion() |> as.character()` · jsonlite `r as.character(packageVersion("jsonlite"))` · knitr `r as.character(packageVersion("knitr"))` · rmarkdown `r as.character(packageVersion("rmarkdown"))`. Las dependencias se registran en `renv.lock`.
+:::
+
+## Referencias {#referencias}
+
+1. BanCoppel, S.A., Institución de Banca Múltiple. [*Informe financiero, segundo trimestre de 2025*](https://www.bancoppel.com/pdf/2T2025_15082025_version_definitiva_compressed.pdf#page=46), pp. impresas 45–50. El caso elegido está en la página impresa 48, hoja 49 del archivo.
+2. Banco de México. [*Sistemas de pagos, SPEI por participante, cuadro CF949*](https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF949&locale=es). Series SF406493 y SF406492, transferencias recibidas en abril de 2025.
+3. Banco de México. [*Circular 14/2017, Reglas del Sistema de Pagos Electrónicos Interbancarios*](https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-14-2017/%7BA06FBFEE-06BB-F249-32FC-25B334B2A744%7D.pdf#page=111), reglas 19.ª y 20.ª.
+4. Comisión Nacional Bancaria y de Valores. [*Disposiciones de carácter general aplicables a las instituciones de crédito*, anexo 12-A](https://dof.gob.mx/abrirPDF.php?anio=2020&archivo=19112020-MAT.pdf&repo=repositorio%2F#page=86). Texto publicado en el Diario Oficial de la Federación el 19 de noviembre de 2020, pp. 86–91.
+5. Comité de Supervisión Bancaria de Basilea. [*Basel Framework, OPE25, Standardised approach*](https://www.bis.org/committees/bcbs/basel-framework/standard/ope/25/inforce/2023-01-01/published/2020-06-05). Clasificación de eventos de pérdida operacional.
+6. Financial Stability Institute. [*Principles for Sound Management of Operational Risk, Executive Summary*](https://www.bis.org/publications/fsi-summary-principles-sound-management-operational-risk-psmor-executive-summary). Síntesis de los principios del Comité de Basilea sobre gestión de riesgos operacionales.
+

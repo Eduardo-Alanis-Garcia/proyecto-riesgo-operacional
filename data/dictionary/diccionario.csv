@@ -1,0 +1,74 @@
+tabla,campo,tipo,unidad,descripcion
+incidentes / eventos,id,texto,clave,Identificador ficticio único tras la limpieza. El consecutivo no indica el orden temporal.
+incidentes / eventos,fecha,fecha,AAAA-MM-DD,Inicio local de la incidencia. El lote completo se atribuye a ese día.
+incidentes / eventos,canal,texto,categoría,Identificador del destino habilitado para recibir el abono (CLABE / Tarjeta / Celular).
+incidentes / eventos,causa,texto,categoría,Una sola causa principal asignada al lote según el catálogo sintético.
+incidentes / eventos,operaciones,entero,abonos,Abonos distintos demorados por la incidencia. Todos se aplican finalmente.
+incidentes / eventos,monto,decimal,MXN,Principal agregado de los abonos demorados. No forma parte del costo.
+incidentes / eventos,minutos,entero,min,Desde el inicio hasta normalizar el lote. Incluye detección y reparación.
+incidentes / eventos,control,lógico,TRUE / FALSE,Indica si había monitoreo automático activo al inicio del incidente.
+incidentes / eventos,t_deteccion,entero,min,Tiempo desde el inicio hasta la detección interna.
+incidentes / eventos,horas_persona,decimal,hora-persona,Esfuerzo agregado de recuperación redondeado a centésimas.
+incidentes / eventos,contactos,entero,contactos,Abonos demorados con atención al cliente. Se imputa un contacto por abono que requirió asistencia.
+eventos,mes,texto,AAAA-MM,Mes de inicio para cruzar con la exposición del mismo canal.
+eventos,costo,decimal,MXN,Costo operativo directo modelado de movilización más recuperación y atención.
+eventos,oportuno,lógico,TRUE / FALSE,Detección interna en 15 minutos o menos según el supuesto de gestión.
+eventos,atipico,lógico,TRUE / FALSE,Costo superior a Q3 más 1.5 veces el rango intercuartílico global. Registro conservado.
+exposicion,mes,texto,AAAA-MM,Mes completo de recepción. Forma una llave única junto con canal.
+exposicion,canal,texto,categoría,Identificador de destino en el mismo catálogo que eventos.
+exposicion,total,entero,abonos,Total de abonos SPEI recibidos por mes y canal incluidos los demorados.
+mensual,mes,texto,AAAA-MM,Mes de agregación de los incidentes y la exposición.
+anual,anio,texto,AAAA,Año natural de agregación.
+canales,canal,texto,categoría,Identificador de destino usado para agrupar resultados.
+resumen / pareto / controles,incidentes,entero,incidentes,Número de incidencias distintas del grupo.
+resumen / pareto,operaciones,entero,abonos,Total de abonos con retraso en el grupo.
+resumen / pareto,monto,decimal,MXN,Principal agregado demorado en el grupo.
+resumen / pareto,costo,decimal,MXN,Costo operativo agregado del grupo.
+resumen,exposicion,entero,abonos,Total recibido en el periodo y canales elegidos.
+resumen,tasa,decimal,por millón,Incidentes por millón de abonos recibidos.
+resumen,afectados,decimal,por 10 mil,Abonos demorados por cada diez mil recibidos.
+resumen / controles,oportunos,decimal,%,Incidencias detectadas a tiempo sobre el total de incidencias del grupo.
+resumen,cobertura,decimal,%,Incidencias con monitoreo automático al inicio sobre el total del grupo.
+resumen / pareto / controles,severidad,decimal,MXN por incidente,Costo medio por incidencia.
+resumen / controles,duracion,decimal,min por incidente,Promedio del tiempo de normalización por incidencia.
+resumen,p95,decimal,MXN por incidente,Percentil 95 del costo individual en el grupo.
+pareto,causa,texto,categoría,Causa principal. Filas ordenadas de mayor a menor costo.
+pareto,porcentaje,decimal,%,Proporción del costo total atribuible a la causa.
+pareto,acumulado,decimal,%,Suma progresiva de porcentajes de costo.
+controles,control,lógico,TRUE / FALSE,Estado del monitoreo usado para separar los grupos.
+controles,deteccion,decimal,min por incidente,Media de los minutos transcurridos hasta la detección.
+calidad,filas,entero,filas,Registros de incidentes antes de limpiar.
+calidad,duplicados,entero,filas,Repeticiones completas excluidas tras normalizar el canal.
+calidad,faltantes,entero,celdas,Valores ausentes en incidentes y exposición. Cualquier ausencia detiene el análisis.
+calidad,validos,entero,incidentes,Registros finales tras normalización y validación.
+calidad,atipicos,entero,incidentes,Registros con indicador atipico verdadero.
+tendencia,razon,decimal,razón,Cociente anual entre tasas ajustadas de incidencia.
+tendencia,inferior,decimal,razón,Límite inferior del intervalo de confianza aproximado del 95 %.
+tendencia,superior,decimal,razón,Límite superior del intervalo de confianza aproximado del 95 %.
+tendencia,dispersion,decimal,razón,Estadístico de Pearson dividido entre grados de libertad residuales.
+escenarios,nombre,texto,categoría,Identifica el escenario anual simulado.
+escenarios,frecuencia,decimal,factor,Multiplicador del número medio de incidentes de 2025.
+escenarios,severidad,decimal,factor,Multiplicador aplicado a cada costo empírico remuestreado.
+escenarios,supuestos,texto,descripción,Variación hipotética frente al año de referencia.
+escenarios,esperada,decimal,MXN anuales,Esperanza analítica del costo agregado.
+escenarios,p95,decimal,MXN anuales,Percentil 95 simulado del costo anual agregado.
+escenarios,p99,decimal,MXN anuales,Percentil 99 simulado del costo anual agregado.
+escenarios,inesperada,decimal,MXN anuales,Exceso del percentil 99 respecto de la esperanza.
+escenarios,media_simulada,decimal,MXN anuales,Promedio de los costos anuales simulados para comparar con la esperanza.
+escenarios,error_mc,decimal,MXN,Error estándar teórico de la media de Monte Carlo.
+umbrales,amarillo,decimal,unidad del indicador,Límite inclusivo que activa vigilancia si todavía no se alcanza rojo.
+umbrales,rojo,decimal,unidad del indicador,Límite inclusivo que activa escalamiento.
+umbrales,sentido,texto,alto / bajo,Dirección de empeoramiento del indicador.
+meta,version,texto,versión,Versión de la estructura exportada.
+meta,sintetico,lógico,TRUE / FALSE,Identifica los datos simulados.
+meta,moneda,texto,clave,Código monetario de los costos y montos.
+meta,periodo,texto,AAAA-MM / AAAA-MM,Meses inicial y final incluidos.
+meta,semilla,entero,semilla,Valor de arranque del generador de la muestra.
+meta,semilla_mc,entero,semilla,Valor de arranque del motor de Monte Carlo.
+meta,simulaciones,entero,años simulados,Número de réplicas anuales por escenario.
+meta,base_mc,entero,AAAA,Año de referencia del modelo anual.
+meta,minutos_objetivo,entero,min,Objetivo interno de tiempo máximo hasta detectar.
+meta,alcance,texto,descripción,Advertencia sobre el uso exclusivamente demostrativo.
+banxico_cf949_bancoppel,mes,texto,AAAA-MM,Mes de referencia de las series oficiales del SIE. Uso exclusivo para contexto.
+banxico_cf949_bancoppel,operaciones,entero,transferencias,Órdenes SPEI recibidas por BanCoppel en ese mes según SF406493. Incluye el total y no identifica demoras.
+banxico_cf949_bancoppel,mdp,decimal,millones de MXN,Importe mensual de SPEI recibidos por BanCoppel según SF406492. No es un costo.

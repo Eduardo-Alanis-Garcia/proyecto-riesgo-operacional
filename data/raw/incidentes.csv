@@ -1,0 +1,976 @@
+"id","fecha","canal","causa","operaciones","monto","minutos","control","t_deteccion","horas_persona","contactos"
+"INC-00001","2023-01-21","CLABE ","Cambio de versión",147,383594.73,58,TRUE,6,1.93,9
+"INC-00002","2023-01-23","CLABE","Cambio de versión",55,73076.91,98,TRUE,5,3.27,8
+"INC-00003","2023-01-06","CLABE","Saturación de cola",164,1029356.73,29,FALSE,10,0.97,6
+"INC-00004","2023-01-27","CLABE","Intermitencia de enlace",178,702793.33,62,FALSE,44,2.07,11
+"INC-00005","2023-01-14","CLABE","Cambio de versión",78,288391.68,54,FALSE,10,1.8,3
+"INC-00006","2023-01-31","CLABE","Validación de cuenta",37,142780.31,57,FALSE,46,1.9,2
+"INC-00007","2023-01-03","CLABE","Saturación de cola",27,41262.2,34,TRUE,11,1.13,1
+"INC-00008","2023-01-12","CLABE","Réplica rezagada",662,568452.59,132,FALSE,19,8.8,79
+"INC-00009","2023-01-24","CLABE","Cambio de versión",76,76191.34,116,FALSE,11,3.87,8
+"INC-00010","2023-01-24","CLABE","Saturación de cola",189,663615.36,75,TRUE,9,2.5,16
+"INC-00011","2023-01-11","CLABE","Error de conciliación",34,112712.26,82,FALSE,29,2.73,0
+"INC-00012","2023-01-27","CLABE","Intermitencia de enlace",55,148486.91,20,TRUE,12,0.67,0
+"INC-00013","2023-01-05","CLABE","Saturación de cola",105,280101.67,54,TRUE,6,1.8,6
+"INC-00014","2023-01-15","CLABE","Error de conciliación",20,36379.73,41,TRUE,5,1.37,1
+"INC-00015","2023-01-24","CLABE","Saturación de cola",6,32688.12,36,TRUE,7,1.2,0
+"INC-00016","2023-01-15","CLABE","Saturación de cola",94,122096.95,57,TRUE,3,1.9,4
+"INC-00017","2023-01-10","CLABE","Error de conciliación",52,72788.1,56,TRUE,4,1.87,4
+"INC-00018","2023-01-10","CLABE","Saturación de cola",110,210103.19,30,TRUE,7,1,4
+"INC-00019","2023-01-30","CLABE","Saturación de cola",16,35636.74,31,TRUE,2,1.03,2
+"INC-00020","2023-01-22","CLABE","Réplica rezagada",360,457797.56,127,FALSE,36,8.47,43
+"INC-00021","2023-01-14","CLABE","Réplica rezagada",1543,6733174.87,186,TRUE,6,12.4,264
+"INC-00022","2023-01-10","CLABE","Error de conciliación",39,86183.06,77,TRUE,5,2.57,6
+"INC-00023","2023-01-04","CLABE","Saturación de cola",129,179231.86,56,TRUE,21,1.87,4
+"INC-00024","2023-01-09","CLABE","Error de conciliación",39,38147.44,65,FALSE,26,2.17,0
+"INC-00025","2023-01-10","CLABE","Saturación de cola",69,75965.82,33,TRUE,9,1.1,1
+"INC-00026","2023-01-01","CLABE","Error de conciliación",34,46204.11,156,FALSE,31,7.8,4
+"INC-00027","2023-01-29","CLABE","Validación de cuenta",10,18464.12,21,FALSE,15,0.7,0
+"INC-00028","2023-01-14","CLABE","Intermitencia de enlace",172,646815.36,51,FALSE,23,1.7,9
+"INC-00029","2023-01-14","CLABE","Error de conciliación",246,753500.12,167,TRUE,8,8.35,33
+"INC-00030","2023-01-22","Tarjeta","Validación de cuenta",2,1772.64,30,TRUE,6,1,0
+"INC-00031","2023-01-27","Tarjeta","Saturación de cola",23,51541.82,18,TRUE,9,0.6,1
+"INC-00032","2023-01-24","Tarjeta","Réplica rezagada",216,392651.9,215,TRUE,8,10.75,35
+"INC-00033","2023-01-17","Tarjeta","Réplica rezagada",76,32910.27,87,FALSE,38,2.9,5
+"INC-00034","2023-01-10","Tarjeta","Validación de cuenta",3,5280.67,17,TRUE,6,0.57,0
+"INC-00035","2023-01-10","Tarjeta","Cambio de versión",131,257726.23,38,TRUE,16,1.27,5
+"INC-00036","2023-01-14","Tarjeta","Intermitencia de enlace",24,17221.7,45,TRUE,5,1.5,2
+"INC-00037","2023-01-30","Tarjeta","Intermitencia de enlace",11,9317.07,54,FALSE,43,1.8,2
+"INC-00038","2023-01-14","Tarjeta","Réplica rezagada",17,9136.93,68,TRUE,6,2.27,2
+"INC-00039","2023-01-29","Tarjeta","Intermitencia de enlace",6,6809.06,18,TRUE,6,0.6,1
+"INC-00040","2023-01-12","Tarjeta","Error de conciliación",5,9394.95,51,FALSE,14,1.7,0
+"INC-00041","2023-01-12","Tarjeta","Cambio de versión",99,82544,49,FALSE,35,1.63,7
+"INC-00042","2023-01-14","Tarjeta","Réplica rezagada",215,141803.2,80,TRUE,4,2.67,26
+"INC-00043","2023-01-25","Celular","Intermitencia de enlace",13,14505.15,15,TRUE,2,0.5,0
+"INC-00044","2023-01-21","Celular","Intermitencia de enlace",2,821.7,9,TRUE,3,0.3,0
+"INC-00045","2023-01-26","Celular","Saturación de cola",44,25683.65,60,TRUE,4,2,0
+"INC-00046","2023-01-03","Celular","Error de conciliación",3,2971.15,31,FALSE,13,1.03,0
+"INC-00047","2023-01-08","Celular","Error de conciliación",9,3545.46,46,TRUE,17,1.53,0
+"INC-00048","2023-02-02","CLABE ","Saturación de cola",38,87921.97,87,FALSE,48,2.9,2
+"INC-00049","2023-02-28","CLABE","Réplica rezagada",47,112638.46,113,TRUE,13,3.77,2
+"INC-00050","2023-02-23","CLABE","Réplica rezagada",262,928233.9,68,TRUE,11,2.27,16
+"INC-00051","2023-02-20","CLABE","Saturación de cola",14,15366.45,32,TRUE,9,1.07,0
+"INC-00052","2023-02-18","CLABE","Intermitencia de enlace",14,25237.29,37,TRUE,6,1.23,2
+"INC-00053","2023-02-22","CLABE","Intermitencia de enlace",36,46296.04,53,FALSE,37,1.77,2
+"INC-00054","2023-02-16","CLABE","Error de conciliación",14,30808.34,24,TRUE,7,0.8,1
+"INC-00055","2023-02-16","CLABE","Intermitencia de enlace",107,142627.24,62,TRUE,7,2.07,6
+"INC-00056","2023-02-16","CLABE","Error de conciliación",42,87880.03,98,FALSE,37,3.27,3
+"INC-00057","2023-02-24","CLABE","Réplica rezagada",109,238996.68,42,TRUE,12,1.4,5
+"INC-00058","2023-02-13","CLABE","Validación de cuenta",7,11568.85,20,TRUE,9,0.67,0
+"INC-00059","2023-02-24","CLABE","Réplica rezagada",537,1853148.51,290,TRUE,5,19.33,142
+"INC-00060","2023-02-10","CLABE","Saturación de cola",263,1097578.05,114,TRUE,5,3.8,17
+"INC-00061","2023-02-08","CLABE","Error de conciliación",61,80636.38,40,FALSE,12,1.33,3
+"INC-00062","2023-02-09","Tarjeta","Validación de cuenta",2,1700.93,20,TRUE,6,0.67,0
+"INC-00063","2023-02-13","Tarjeta","Intermitencia de enlace",52,73700.24,24,TRUE,14,0.8,4
+"INC-00064","2023-02-09","Tarjeta","Cambio de versión",296,584085.16,99,FALSE,39,3.3,22
+"INC-00065","2023-02-24","Tarjeta","Réplica rezagada",1066,827323.15,131,FALSE,22,8.73,136
+"INC-00066","2023-02-23","Tarjeta","Error de conciliación",35,87246.2,157,TRUE,6,7.85,7
+"INC-00067","2023-02-03","Tarjeta","Error de conciliación",7,12356.77,23,TRUE,5,0.77,0
+"INC-00068","2023-02-26","Tarjeta","Intermitencia de enlace",36,36149.2,36,FALSE,22,1.2,2
+"INC-00069","2023-02-01","Celular","Intermitencia de enlace",1,330.21,23,TRUE,6,0.77,0
+"INC-00070","2023-02-18","Celular","Error de conciliación",1,747.86,42,TRUE,4,1.4,0
+"INC-00071","2023-02-02","Celular","Validación de cuenta",1,1161.42,10,TRUE,3,0.33,0
+"INC-00072","2023-02-28","Celular","Réplica rezagada",286,171510.39,251,FALSE,191,12.55,64
+"INC-00073","2023-02-06","Celular","Réplica rezagada",103,96680.61,175,TRUE,7,8.75,14
+"INC-00074","2023-02-18","Celular","Error de conciliación",16,21078.37,122,TRUE,6,6.1,2
+"INC-00075","2023-03-05","CLABE","Intermitencia de enlace",72,108186.16,60,FALSE,28,2,4
+"INC-00076","2023-03-14","CLABE","Saturación de cola",18,74884.56,51,FALSE,43,1.7,2
+"INC-00077","2023-03-22","CLABE","Cambio de versión",238,335382.01,167,FALSE,21,8.35,43
+"INC-00078","2023-03-08","CLABE","Validación de cuenta",6,16555.44,64,FALSE,42,2.13,0
+"INC-00079","2023-03-01","CLABE","Validación de cuenta",8,36824.33,46,TRUE,9,1.53,0
+"INC-00080","2023-03-05","CLABE","Réplica rezagada",413,976528.14,110,FALSE,22,5.5,39
+"INC-00081","2023-03-19","CLABE","Saturación de cola",128,719751.26,43,TRUE,17,1.43,14
+"INC-00082","2023-03-07","CLABE","Error de conciliación",41,78052.55,79,TRUE,5,2.63,3
+"INC-00083","2023-03-26","CLABE","Validación de cuenta",7,14355.96,52,TRUE,9,1.73,1
+"INC-00084","2023-03-26","CLABE","Saturación de cola",133,552813.32,35,TRUE,2,1.17,2
+"INC-00085","2023-03-14","CLABE","Saturación de cola",51,152151.82,48,TRUE,6,1.6,5
+"INC-00086","2023-03-16","Tarjeta","Intermitencia de enlace",18,14164.86,26,TRUE,16,0.87,4
+"INC-00087","2023-03-15","Tarjeta","Validación de cuenta",4,11085.58,29,FALSE,21,0.97,0
+"INC-00088","2023-03-02","Tarjeta","Intermitencia de enlace",18,12746.74,34,TRUE,14,1.13,0
+"INC-00089","2023-03-24","Tarjeta","Saturación de cola",192,486136.14,64,TRUE,6,2.13,12
+"INC-00090","2023-03-16","Tarjeta","Saturación de cola",38,18979.99,20,TRUE,4,0.67,1
+"INC-00091","2023-03-04","Tarjeta","Réplica rezagada",511,664014.51,112,FALSE,20,5.6,50
+"INC-00092","2023-03-07","Celular","Intermitencia de enlace",6,12088.03,25,TRUE,12,0.83,0
+"INC-00093","2023-03-14","Celular","Réplica rezagada",18,18295.35,76,TRUE,5,2.53,1
+"INC-00094","2023-03-25","Celular","Saturación de cola",18,9596.44,52,FALSE,31,1.73,0
+"INC-00095","2023-03-22","Celular ","Validación de cuenta",2,1860.15,12,TRUE,5,0.4,0
+"INC-00096","2023-04-21","CLABE","Saturación de cola",12,14493.88,21,TRUE,7,0.7,0
+"INC-00097","2023-04-28","CLABE","Error de conciliación",173,290344.73,83,TRUE,8,2.77,12
+"INC-00098","2023-04-16","CLABE","Réplica rezagada",2887,2212185.45,253,TRUE,7,16.87,617
+"INC-00099","2023-04-10","CLABE","Error de conciliación",21,33737.09,34,TRUE,3,1.13,0
+"INC-00100","2023-04-20","CLABE","Intermitencia de enlace",9,18779.72,23,TRUE,4,0.77,0
+"INC-00101","2023-04-04","CLABE","Saturación de cola",12,26751.55,97,FALSE,18,3.23,1
+"INC-00102","2023-04-08","CLABE","Error de conciliación",3,4631.47,58,FALSE,11,1.93,0
+"INC-00103","2023-04-09","CLABE","Error de conciliación",22,50011.58,24,TRUE,3,0.8,2
+"INC-00104","2023-04-14","CLABE","Saturación de cola",124,1060547.39,114,TRUE,5,3.8,12
+"INC-00105","2023-04-29","CLABE","Saturación de cola",416,645606.71,75,FALSE,22,3.75,28
+"INC-00106","2023-04-13","CLABE","Réplica rezagada",243,582860.7,382,TRUE,7,19.1,69
+"INC-00107","2023-04-02","CLABE","Cambio de versión",75,161220.99,40,TRUE,15,1.33,3
+"INC-00108","2023-04-02","CLABE","Saturación de cola",21,33883.25,33,FALSE,27,1.1,0
+"INC-00109","2023-04-12","Tarjeta","Intermitencia de enlace",14,16737.21,14,TRUE,2,0.47,0
+"INC-00110","2023-04-05","Tarjeta","Error de conciliación",2,1299.26,60,TRUE,2,2,0
+"INC-00111","2023-04-06","Tarjeta","Saturación de cola",31,21471.23,50,FALSE,15,1.67,2
+"INC-00112","2023-04-12","Tarjeta","Saturación de cola",12,27780.09,27,TRUE,1,0.9,0
+"INC-00113","2023-04-09","Tarjeta","Réplica rezagada",115,298841.45,58,TRUE,4,1.93,6
+"INC-00114","2023-04-19","Tarjeta","Réplica rezagada",253,157597.15,191,TRUE,4,9.55,49
+"INC-00115","2023-04-17","Tarjeta","Réplica rezagada",471,482180.95,113,TRUE,7,5.65,56
+"INC-00116","2023-04-03","Tarjeta","Validación de cuenta",1,762.48,33,TRUE,9,1.1,0
+"INC-00117","2023-04-28","Celular","Réplica rezagada",7,8694.94,81,TRUE,6,2.7,2
+"INC-00118","2023-04-18","Celular","Réplica rezagada",253,324597.18,355,FALSE,28,17.75,73
+"INC-00119","2023-04-13","Celular","Réplica rezagada",6,3133.92,55,TRUE,5,1.83,0
+"INC-00120","2023-04-09","Celular","Cambio de versión",147,86631.13,97,TRUE,3,3.23,12
+"INC-00121","2023-04-04","Celular","Cambio de versión",30,24897.49,222,FALSE,94,11.1,9
+"INC-00122","2023-04-25","Celular","Intermitencia de enlace",24,101753.33,99,FALSE,55,3.3,6
+"INC-00123","2023-05-05","CLABE","Réplica rezagada",167,419673.78,70,TRUE,6,2.33,15
+"INC-00124","2023-05-02","CLABE","Intermitencia de enlace",36,67403.9,27,TRUE,11,0.9,0
+"INC-00125","2023-05-30","CLABE","Réplica rezagada",334,344248.89,116,TRUE,13,5.8,48
+"INC-00126","2023-05-03","CLABE","Réplica rezagada",147,147912.47,80,TRUE,8,2.67,13
+"INC-00127","2023-05-03","CLABE","Saturación de cola",606,1233544.64,146,FALSE,39,9.73,66
+"INC-00128","2023-05-04","CLABE","Saturación de cola",17,99765.34,38,FALSE,9,1.27,2
+"INC-00129","2023-05-18","CLABE","Error de conciliación",15,51863.83,29,TRUE,4,0.97,0
+"INC-00130","2023-05-03","CLABE","Réplica rezagada",179,252594.34,186,FALSE,97,9.3,28
+"INC-00131","2023-05-31","CLABE","Saturación de cola",141,224919.38,50,FALSE,32,1.67,9
+"INC-00132","2023-05-30","CLABE","Error de conciliación",81,192727.26,72,FALSE,29,2.4,8
+"INC-00133","2023-05-27","CLABE","Réplica rezagada",621,1258047.91,58,FALSE,11,2.9,37
+"INC-00134","2023-05-25","Tarjeta","Error de conciliación",8,9983.69,42,TRUE,2,1.4,2
+"INC-00135","2023-05-09","Tarjeta","Réplica rezagada",7,3160.46,73,FALSE,38,2.43,1
+"INC-00136","2023-05-17","Tarjeta","Error de conciliación",33,57924.23,50,TRUE,6,1.67,3
+"INC-00137","2023-05-25","Tarjeta","Saturación de cola",79,246876.99,72,FALSE,16,2.4,4
+"INC-00138","2023-05-07","Tarjeta","Réplica rezagada",162,126260.73,126,TRUE,7,6.3,20
+"INC-00139","2023-05-27","Tarjeta","Intermitencia de enlace",10,12614.17,66,TRUE,3,2.2,0
+"INC-00140","2023-05-18","Tarjeta","Cambio de versión",338,154242,158,TRUE,12,10.53,50
+"INC-00141","2023-05-19","Tarjeta","Error de conciliación",38,19040.58,74,FALSE,62,2.47,0
+"INC-00142","2023-05-20","Tarjeta ","Validación de cuenta",2,1523.44,25,TRUE,11,0.83,1
+"INC-00143","2023-05-04","Tarjeta","Réplica rezagada",748,853518.01,213,TRUE,9,14.2,144
+"INC-00144","2023-05-07","Tarjeta","Saturación de cola",21,62170.57,20,TRUE,4,0.67,1
+"INC-00145","2023-05-22","Tarjeta","Saturación de cola",17,15097.77,25,TRUE,5,0.83,2
+"INC-00146","2023-05-04","Tarjeta","Réplica rezagada",179,125251.15,121,FALSE,52,6.05,22
+"INC-00147","2023-05-07","Tarjeta","Saturación de cola",8,7067.57,25,TRUE,10,0.83,0
+"INC-00148","2023-05-18","Tarjeta","Error de conciliación",17,31040.25,33,FALSE,19,1.1,0
+"INC-00149","2023-05-08","Celular","Intermitencia de enlace",28,24925.15,50,FALSE,24,1.67,2
+"INC-00150","2023-05-31","Celular","Error de conciliación",10,6978.97,19,TRUE,7,0.63,0
+"INC-00151","2023-05-21","Celular","Réplica rezagada",44,22250.49,252,FALSE,21,12.6,9
+"INC-00152","2023-05-05","Celular","Intermitencia de enlace",8,6334.21,22,TRUE,2,0.73,0
+"INC-00153","2023-05-20","Celular","Error de conciliación",11,15487.23,203,TRUE,33,10.15,3
+"INC-00154","2023-05-26","Celular","Error de conciliación",1,935.05,20,TRUE,3,0.67,0
+"INC-00155","2023-06-08","CLABE","Error de conciliación",5,9035.8,17,TRUE,4,0.57,0
+"INC-00156","2023-06-15","CLABE","Cambio de versión",145,133887.32,62,FALSE,19,2.07,10
+"INC-00157","2023-06-08","CLABE","Intermitencia de enlace",50,92433.86,14,TRUE,8,0.47,0
+"INC-00158","2023-06-24","CLABE","Error de conciliación",5,9803.37,21,TRUE,4,0.7,0
+"INC-00159","2023-06-21","CLABE","Saturación de cola",84,131175.42,90,FALSE,57,3,6
+"INC-00160","2023-06-30","CLABE","Validación de cuenta",2,5766.88,18,TRUE,5,0.6,0
+"INC-00161","2023-06-19","CLABE","Saturación de cola",172,220374.81,36,TRUE,8,1.2,9
+"INC-00162","2023-06-22","CLABE","Saturación de cola",58,65182.63,33,TRUE,19,1.1,1
+"INC-00163","2023-06-24","CLABE","Réplica rezagada",251,368457.09,251,TRUE,4,12.55,42
+"INC-00164","2023-06-17","CLABE","Error de conciliación",269,347327.11,92,TRUE,4,3.07,32
+"INC-00165","2023-06-08","CLABE","Error de conciliación",23,147018.19,92,FALSE,49,3.07,3
+"INC-00166","2023-06-07","CLABE","Intermitencia de enlace",119,262127.06,51,TRUE,5,1.7,6
+"INC-00167","2023-06-27","CLABE","Réplica rezagada",441,527188.16,38,TRUE,5,1.9,15
+"INC-00168","2023-06-10","CLABE","Error de conciliación",24,64505.51,24,TRUE,5,0.8,1
+"INC-00169","2023-06-27","CLABE","Cambio de versión",375,577082.13,90,FALSE,10,4.5,32
+"INC-00170","2023-06-12","Tarjeta","Intermitencia de enlace",12,10202.89,34,TRUE,10,1.13,0
+"INC-00171","2023-06-13","Tarjeta","Error de conciliación",8,6132.82,70,TRUE,5,2.33,2
+"INC-00172","2023-06-22","Tarjeta","Validación de cuenta",2,5226.59,25,TRUE,2,0.83,0
+"INC-00173","2023-06-09","Tarjeta","Cambio de versión",210,78720.2,49,TRUE,2,1.63,14
+"INC-00174","2023-06-16","Tarjeta","Saturación de cola",29,28480.89,58,FALSE,38,1.93,0
+"INC-00175","2023-06-16","Tarjeta","Saturación de cola",126,201946.71,130,FALSE,28,6.5,14
+"INC-00176","2023-06-30","Tarjeta","Error de conciliación",61,47954.28,74,TRUE,4,2.47,3
+"INC-00177","2023-06-28","Tarjeta","Error de conciliación",11,10459.12,54,TRUE,8,1.8,0
+"INC-00178","2023-06-15","Tarjeta","Cambio de versión",445,402178.25,182,TRUE,11,12.13,63
+"INC-00179","2023-06-21","Tarjeta","Réplica rezagada",332,485480.44,142,FALSE,14,9.47,45
+"INC-00180","2023-06-12","Tarjeta","Validación de cuenta",5,9223.75,24,TRUE,2,0.8,0
+"INC-00181","2023-06-12","Tarjeta","Validación de cuenta",7,6674.22,27,TRUE,11,0.9,0
+"INC-00182","2023-06-23","Celular","Réplica rezagada",198,147452.96,85,FALSE,21,2.83,13
+"INC-00183","2023-06-19","Celular","Error de conciliación",5,3388.83,96,TRUE,3,3.2,0
+"INC-00184","2023-07-26","CLABE","Réplica rezagada",42,45987.33,59,TRUE,7,1.97,0
+"INC-00185","2023-07-10","CLABE","Validación de cuenta",1,1979.04,29,TRUE,4,0.97,0
+"INC-00186","2023-07-11","CLABE","Saturación de cola",5,11642.91,24,TRUE,6,0.8,0
+"INC-00187","2023-07-15","CLABE","Error de conciliación",27,33828.9,135,TRUE,9,6.75,2
+"INC-00188","2023-07-28","CLABE","Réplica rezagada",48,62390.41,32,TRUE,4,1.07,1
+"INC-00189","2023-07-11","CLABE ","Error de conciliación",80,182865.01,60,FALSE,37,2,4
+"INC-00190","2023-07-16","CLABE","Cambio de versión",34,25155.06,52,TRUE,5,1.73,4
+"INC-00191","2023-07-06","CLABE","Intermitencia de enlace",27,39454.54,9,TRUE,4,0.3,0
+"INC-00192","2023-07-21","CLABE","Cambio de versión",211,271296.36,138,FALSE,21,6.9,21
+"INC-00193","2023-07-08","CLABE","Validación de cuenta",23,30608.27,70,FALSE,46,2.33,1
+"INC-00194","2023-07-09","CLABE","Saturación de cola",73,190888.66,32,TRUE,8,1.07,3
+"INC-00195","2023-07-27","CLABE","Réplica rezagada",253,624515.65,36,TRUE,7,1.2,15
+"INC-00196","2023-07-31","CLABE","Réplica rezagada",235,302920.87,84,TRUE,3,2.8,22
+"INC-00197","2023-07-16","CLABE","Error de conciliación",43,68664.3,30,TRUE,4,1,3
+"INC-00198","2023-07-19","CLABE","Réplica rezagada",132,149780.56,87,TRUE,10,2.9,12
+"INC-00199","2023-07-15","CLABE","Réplica rezagada",200,319856.56,160,TRUE,9,8,27
+"INC-00200","2023-07-08","CLABE","Réplica rezagada",1216,13345552.93,88,TRUE,5,4.4,99
+"INC-00201","2023-07-18","CLABE","Intermitencia de enlace",108,177348.5,30,TRUE,8,1,4
+"INC-00202","2023-07-11","Tarjeta","Error de conciliación",22,34931.17,51,FALSE,9,1.7,0
+"INC-00203","2023-07-22","Tarjeta","Error de conciliación",15,13633.69,85,FALSE,29,2.83,1
+"INC-00204","2023-07-26","Tarjeta","Saturación de cola",64,90961.37,68,TRUE,12,2.27,4
+"INC-00205","2023-07-31","Tarjeta","Error de conciliación",2,1111.38,46,TRUE,3,1.53,0
+"INC-00206","2023-07-10","Tarjeta","Réplica rezagada",121,81276.35,147,FALSE,36,7.35,19
+"INC-00207","2023-07-17","Tarjeta","Réplica rezagada",222,166010.89,118,FALSE,18,3.93,21
+"INC-00208","2023-07-09","Tarjeta","Saturación de cola",71,173010.23,46,TRUE,3,1.53,5
+"INC-00209","2023-07-17","Tarjeta","Cambio de versión",133,112323.8,151,FALSE,89,7.55,16
+"INC-00210","2023-07-26","Tarjeta","Intermitencia de enlace",23,22315.22,38,FALSE,17,1.27,0
+"INC-00211","2023-07-18","Tarjeta","Validación de cuenta",4,6252.19,23,TRUE,3,0.77,0
+"INC-00212","2023-07-25","Tarjeta","Validación de cuenta",3,2389.05,25,TRUE,3,0.83,0
+"INC-00213","2023-07-24","Celular","Saturación de cola",42,20170.54,142,TRUE,7,7.1,4
+"INC-00214","2023-07-03","Celular","Saturación de cola",25,10979.87,25,FALSE,15,0.83,0
+"INC-00215","2023-08-24","CLABE","Réplica rezagada",322,257364.35,65,FALSE,21,3.25,20
+"INC-00216","2023-08-16","CLABE","Error de conciliación",12,20012.87,23,FALSE,7,0.77,0
+"INC-00217","2023-08-17","CLABE","Intermitencia de enlace",163,289186.79,92,FALSE,85,3.07,18
+"INC-00218","2023-08-22","CLABE","Saturación de cola",90,91690.44,113,FALSE,98,3.77,5
+"INC-00219","2023-08-19","CLABE","Error de conciliación",89,302795.57,67,TRUE,5,2.23,4
+"INC-00220","2023-08-16","CLABE","Saturación de cola",2,4239.39,36,TRUE,4,1.2,0
+"INC-00221","2023-08-24","CLABE","Saturación de cola",60,246309.86,59,TRUE,14,1.97,2
+"INC-00222","2023-08-23","CLABE","Réplica rezagada",1037,5140921.6,220,TRUE,23,14.67,193
+"INC-00223","2023-08-25","CLABE","Réplica rezagada",375,290230.79,37,TRUE,6,1.85,17
+"INC-00224","2023-08-09","Tarjeta","Validación de cuenta",5,13295.49,13,TRUE,2,0.43,0
+"INC-00225","2023-08-01","Tarjeta","Validación de cuenta",18,10569.08,31,FALSE,19,1.03,2
+"INC-00226","2023-08-06","Tarjeta","Réplica rezagada",19,15794.18,148,FALSE,34,7.4,2
+"INC-00227","2023-08-20","Tarjeta","Réplica rezagada",145,174008.34,68,TRUE,2,2.27,10
+"INC-00228","2023-08-30","Tarjeta","Saturación de cola",10,13126.24,49,FALSE,17,1.63,1
+"INC-00229","2023-08-20","Celular","Validación de cuenta",3,1056.02,20,TRUE,11,0.67,0
+"INC-00230","2023-09-22","CLABE","Intermitencia de enlace",64,78232.48,41,TRUE,9,1.37,4
+"INC-00231","2023-09-09","CLABE","Saturación de cola",102,127132.64,30,TRUE,11,1,2
+"INC-00232","2023-09-07","CLABE","Réplica rezagada",62,107704.95,75,FALSE,33,2.5,2
+"INC-00233","2023-09-21","CLABE","Saturación de cola",341,1200582.04,75,FALSE,39,3.75,19
+"INC-00234","2023-09-27","CLABE","Cambio de versión",256,1309815.25,65,TRUE,5,2.17,16
+"INC-00235","2023-09-04","CLABE","Validación de cuenta",4,4937.63,13,TRUE,3,0.43,1
+"INC-00236","2023-09-05","CLABE ","Intermitencia de enlace",192,264326.02,55,FALSE,31,1.83,12
+"INC-00237","2023-09-02","CLABE","Réplica rezagada",129,93422.45,89,FALSE,17,2.97,6
+"INC-00238","2023-09-29","CLABE","Intermitencia de enlace",23,76494.94,20,TRUE,4,0.67,0
+"INC-00239","2023-09-27","CLABE","Saturación de cola",171,947945.65,50,TRUE,7,1.67,8
+"INC-00240","2023-09-27","CLABE","Saturación de cola",68,85875.39,34,TRUE,9,1.13,0
+"INC-00241","2023-09-07","CLABE","Réplica rezagada",588,837683.14,99,TRUE,4,4.95,45
+"INC-00242","2023-09-25","CLABE","Error de conciliación",9,6750.8,56,FALSE,14,1.87,0
+"INC-00243","2023-09-30","CLABE","Intermitencia de enlace",41,65362.01,15,TRUE,8,0.5,0
+"INC-00244","2023-09-30","CLABE","Réplica rezagada",481,2695980.33,215,FALSE,73,14.33,94
+"INC-00245","2023-09-29","CLABE","Intermitencia de enlace",388,1521032.06,73,FALSE,28,3.65,29
+"INC-00246","2023-09-17","Tarjeta","Cambio de versión",16,6276.03,45,TRUE,12,1.5,0
+"INC-00247","2023-09-25","Tarjeta","Saturación de cola",22,17745.05,28,FALSE,12,0.93,1
+"INC-00248","2023-09-02","Tarjeta","Validación de cuenta",5,4104.74,19,TRUE,3,0.63,0
+"INC-00249","2023-09-27","Tarjeta","Saturación de cola",37,31278.46,23,TRUE,4,0.77,3
+"INC-00250","2023-09-24","Tarjeta","Intermitencia de enlace",9,4936.67,18,TRUE,6,0.6,1
+"INC-00251","2023-09-07","Tarjeta","Error de conciliación",48,184916.93,53,TRUE,5,1.77,4
+"INC-00252","2023-09-08","Celular","Réplica rezagada",70,19928.43,75,TRUE,6,2.5,6
+"INC-00253","2023-09-24","Celular","Saturación de cola",9,8245.15,29,TRUE,9,0.97,0
+"INC-00254","2023-09-28","Celular","Validación de cuenta",2,1595,54,FALSE,16,1.8,0
+"INC-00255","2023-10-20","CLABE","Error de conciliación",27,58310.53,80,FALSE,53,2.67,1
+"INC-00256","2023-10-25","CLABE","Error de conciliación",57,256560.97,107,TRUE,9,3.57,2
+"INC-00257","2023-10-11","CLABE","Saturación de cola",7,11040.31,10,FALSE,5,0.33,0
+"INC-00258","2023-10-29","CLABE","Saturación de cola",6,17434.05,44,FALSE,16,1.47,0
+"INC-00259","2023-10-17","CLABE","Saturación de cola",143,260997.05,158,TRUE,6,7.9,22
+"INC-00260","2023-10-24","CLABE","Saturación de cola",93,78305.86,21,TRUE,6,0.7,4
+"INC-00261","2023-10-04","CLABE","Réplica rezagada",446,403464.1,106,FALSE,67,5.3,45
+"INC-00262","2023-10-26","CLABE","Error de conciliación",17,33224.78,22,TRUE,4,0.73,0
+"INC-00263","2023-10-28","CLABE","Réplica rezagada",173,418124.09,403,TRUE,12,20.15,54
+"INC-00264","2023-10-14","CLABE","Réplica rezagada",224,810024.32,155,TRUE,3,7.75,34
+"INC-00265","2023-10-08","CLABE","Réplica rezagada",285,307538.27,42,TRUE,4,1.4,19
+"INC-00266","2023-10-03","CLABE","Réplica rezagada",255,308767.69,114,TRUE,8,3.8,26
+"INC-00267","2023-10-14","CLABE","Intermitencia de enlace",127,231533.31,42,FALSE,30,1.4,5
+"INC-00268","2023-10-29","CLABE","Saturación de cola",207,754737.69,59,TRUE,17,1.97,16
+"INC-00269","2023-10-21","CLABE","Error de conciliación",60,243329.77,48,TRUE,3,1.6,7
+"INC-00270","2023-10-08","CLABE","Validación de cuenta",5,10047.03,12,TRUE,2,0.4,0
+"INC-00271","2023-10-23","CLABE","Réplica rezagada",371,1150958.17,173,TRUE,7,11.53,63
+"INC-00272","2023-10-21","CLABE","Saturación de cola",144,564745.26,65,TRUE,8,2.17,4
+"INC-00273","2023-10-19","CLABE","Validación de cuenta",2,2351.27,22,TRUE,7,0.73,0
+"INC-00274","2023-10-02","CLABE","Error de conciliación",10,14437.71,41,TRUE,6,1.37,0
+"INC-00275","2023-10-22","CLABE","Error de conciliación",34,119475.34,71,TRUE,5,2.37,2
+"INC-00276","2023-10-15","CLABE","Saturación de cola",726,3577347.07,72,FALSE,29,3.6,43
+"INC-00277","2023-10-20","Tarjeta","Saturación de cola",52,43583.98,64,TRUE,5,2.13,2
+"INC-00278","2023-10-12","Tarjeta","Réplica rezagada",83,34953.14,94,TRUE,4,3.13,11
+"INC-00279","2023-10-02","Tarjeta","Saturación de cola",8,16542.09,33,TRUE,12,1.1,1
+"INC-00280","2023-10-10","Tarjeta","Intermitencia de enlace",19,11149.6,32,TRUE,12,1.07,0
+"INC-00281","2023-10-04","Tarjeta","Réplica rezagada",230,254217.14,73,TRUE,4,2.43,16
+"INC-00282","2023-10-25","Tarjeta","Saturación de cola",57,22165.8,54,FALSE,16,1.8,2
+"INC-00283","2023-10-10","Tarjeta ","Réplica rezagada",362,173403.58,133,FALSE,20,8.87,43
+"INC-00284","2023-10-13","Tarjeta","Error de conciliación",17,25754.39,48,TRUE,8,1.6,0
+"INC-00285","2023-10-31","Tarjeta","Intermitencia de enlace",4,7050.98,17,TRUE,2,0.57,0
+"INC-00286","2023-10-28","Tarjeta","Réplica rezagada",167,58351.52,90,TRUE,4,3,17
+"INC-00287","2023-10-11","Tarjeta","Intermitencia de enlace",55,24784.3,56,FALSE,26,1.87,1
+"INC-00288","2023-10-28","Tarjeta","Réplica rezagada",77,125744.72,231,TRUE,6,11.55,16
+"INC-00289","2023-10-19","Tarjeta","Saturación de cola",42,12932.1,39,FALSE,15,1.3,2
+"INC-00290","2023-10-06","Tarjeta","Saturación de cola",20,26686.74,64,FALSE,9,2.13,0
+"INC-00291","2023-10-06","Celular","Saturación de cola",3,2046.6,13,TRUE,5,0.43,0
+"INC-00292","2023-10-29","Celular","Validación de cuenta",4,7645.64,28,TRUE,2,0.93,0
+"INC-00293","2023-10-27","Celular","Error de conciliación",5,2219.33,63,FALSE,11,2.1,0
+"INC-00294","2023-10-17","Celular","Intermitencia de enlace",28,14225.81,66,FALSE,31,2.2,4
+"INC-00295","2023-10-11","Celular","Intermitencia de enlace",1,3003.45,23,FALSE,7,0.77,0
+"INC-00296","2023-11-16","CLABE","Validación de cuenta",2,2970.77,17,TRUE,6,0.57,0
+"INC-00297","2023-11-11","CLABE","Validación de cuenta",5,14100.23,22,TRUE,6,0.73,0
+"INC-00298","2023-11-01","CLABE","Intermitencia de enlace",1,1332.13,18,TRUE,8,0.6,0
+"INC-00299","2023-11-03","CLABE","Error de conciliación",12,18047.57,93,FALSE,34,3.1,1
+"INC-00300","2023-11-22","CLABE","Error de conciliación",112,322286.91,120,TRUE,5,4,10
+"INC-00301","2023-11-05","CLABE","Réplica rezagada",1083,1912792.7,287,TRUE,12,19.13,246
+"INC-00302","2023-11-14","CLABE","Error de conciliación",91,236515.67,48,TRUE,2,1.6,4
+"INC-00303","2023-11-06","CLABE","Error de conciliación",29,53205.68,40,TRUE,8,1.33,2
+"INC-00304","2023-11-05","CLABE","Cambio de versión",215,174778.14,106,FALSE,50,3.53,24
+"INC-00305","2023-11-12","CLABE","Error de conciliación",110,141683.01,54,TRUE,4,1.8,6
+"INC-00306","2023-11-10","CLABE","Saturación de cola",29,36995.19,33,TRUE,8,1.1,2
+"INC-00307","2023-11-04","CLABE","Cambio de versión",881,1132572.94,154,TRUE,4,10.27,87
+"INC-00308","2023-11-05","CLABE","Validación de cuenta",3,3326.99,13,TRUE,5,0.43,0
+"INC-00309","2023-11-21","CLABE","Saturación de cola",33,31360.18,47,FALSE,30,1.57,2
+"INC-00310","2023-11-27","CLABE","Intermitencia de enlace",74,68432.19,29,TRUE,9,0.97,3
+"INC-00311","2023-11-23","CLABE","Error de conciliación",12,21053.81,36,TRUE,5,1.2,0
+"INC-00312","2023-11-19","CLABE","Error de conciliación",3,2246.86,46,TRUE,4,1.53,0
+"INC-00313","2023-11-09","CLABE","Saturación de cola",93,238072.95,26,FALSE,15,0.87,3
+"INC-00314","2023-11-03","CLABE","Saturación de cola",15,30394.23,16,TRUE,4,0.53,0
+"INC-00315","2023-11-15","CLABE","Intermitencia de enlace",28,148183.97,23,TRUE,7,0.77,4
+"INC-00316","2023-11-13","Tarjeta","Validación de cuenta",4,3720.38,30,FALSE,23,1,0
+"INC-00317","2023-11-23","Tarjeta","Error de conciliación",34,23802.47,74,TRUE,10,2.47,2
+"INC-00318","2023-11-09","Tarjeta","Cambio de versión",220,571558.25,42,TRUE,2,1.4,6
+"INC-00319","2023-11-03","Tarjeta","Réplica rezagada",151,64939.93,183,TRUE,7,9.15,24
+"INC-00320","2023-11-08","Tarjeta","Réplica rezagada",197,222041.3,105,TRUE,9,3.5,18
+"INC-00321","2023-11-28","Tarjeta","Saturación de cola",34,24598.29,76,FALSE,19,2.53,4
+"INC-00322","2023-11-28","Tarjeta","Error de conciliación",15,33788.17,39,FALSE,15,1.3,0
+"INC-00323","2023-11-24","Tarjeta","Saturación de cola",60,71281.35,51,TRUE,16,1.7,3
+"INC-00324","2023-11-14","Tarjeta","Error de conciliación",17,15522.93,34,TRUE,23,1.13,0
+"INC-00325","2023-11-09","Tarjeta","Cambio de versión",50,44678.86,112,FALSE,93,3.73,6
+"INC-00326","2023-11-11","Tarjeta","Cambio de versión",5,6639.98,64,TRUE,3,2.13,0
+"INC-00327","2023-11-22","Celular","Cambio de versión",112,108147.48,115,FALSE,45,3.83,7
+"INC-00328","2023-12-22","CLABE","Cambio de versión",25,30957.6,28,TRUE,8,0.93,0
+"INC-00329","2023-12-04","CLABE","Réplica rezagada",6,4858.24,125,TRUE,7,6.25,0
+"INC-00330","2023-12-29","CLABE ","Validación de cuenta",6,8664.48,17,TRUE,6,0.57,0
+"INC-00331","2023-12-08","CLABE","Intermitencia de enlace",31,90229.98,23,TRUE,4,0.77,2
+"INC-00332","2023-12-22","CLABE","Validación de cuenta",71,154396.01,66,FALSE,44,2.2,3
+"INC-00333","2023-12-28","CLABE","Réplica rezagada",505,735977.86,101,FALSE,39,5.05,53
+"INC-00334","2023-12-28","CLABE","Réplica rezagada",646,771889.71,93,TRUE,8,4.65,64
+"INC-00335","2023-12-02","CLABE","Saturación de cola",54,88659.7,86,FALSE,13,2.87,5
+"INC-00336","2023-12-07","CLABE","Error de conciliación",133,130910.79,78,FALSE,14,2.6,13
+"INC-00337","2023-12-24","CLABE","Réplica rezagada",83,185111.42,135,FALSE,30,6.75,15
+"INC-00338","2023-12-25","CLABE","Cambio de versión",282,687192.3,85,TRUE,5,2.83,24
+"INC-00339","2023-12-27","CLABE","Réplica rezagada",2127,4162305.92,306,TRUE,3,20.4,508
+"INC-00340","2023-12-12","CLABE","Réplica rezagada",1084,5660979.06,204,TRUE,11,13.6,173
+"INC-00341","2023-12-04","Tarjeta","Saturación de cola",33,46588.97,31,FALSE,6,1.03,0
+"INC-00342","2023-12-16","Tarjeta","Saturación de cola",32,17226.7,37,TRUE,20,1.23,1
+"INC-00343","2023-12-22","Tarjeta","Réplica rezagada",86,90502.02,75,TRUE,18,2.5,7
+"INC-00344","2023-12-18","Tarjeta","Validación de cuenta",23,34457.34,52,FALSE,39,1.73,2
+"INC-00345","2023-12-23","Tarjeta","Saturación de cola",52,56990.47,54,TRUE,7,1.8,1
+"INC-00346","2023-12-10","Tarjeta","Saturación de cola",204,376762.13,44,TRUE,10,1.47,13
+"INC-00347","2023-12-29","Tarjeta","Error de conciliación",31,28690.28,50,TRUE,9,1.67,0
+"INC-00348","2023-12-21","Tarjeta","Error de conciliación",4,3944.91,104,FALSE,16,3.47,0
+"INC-00349","2023-12-03","Tarjeta","Réplica rezagada",157,167881.64,76,TRUE,3,2.53,11
+"INC-00350","2023-12-28","Tarjeta","Saturación de cola",32,19278.79,66,FALSE,42,2.2,1
+"INC-00351","2023-12-12","Tarjeta","Saturación de cola",39,29631.91,28,TRUE,13,0.93,3
+"INC-00352","2023-12-29","Celular","Intermitencia de enlace",13,11044.04,55,FALSE,28,1.83,0
+"INC-00353","2023-12-17","Celular","Error de conciliación",22,19739.75,183,TRUE,9,9.15,3
+"INC-00354","2023-12-25","Celular","Validación de cuenta",1,1310.96,12,TRUE,4,0.4,0
+"INC-00355","2023-12-07","Celular","Intermitencia de enlace",2,1315.76,24,TRUE,6,0.8,0
+"INC-00356","2023-12-09","Celular","Réplica rezagada",57,31706.74,200,TRUE,5,10,13
+"INC-00357","2023-12-09","Celular","Saturación de cola",87,62259.99,61,TRUE,4,2.03,5
+"INC-00358","2024-01-16","CLABE","Error de conciliación",21,39766,27,TRUE,4,0.9,0
+"INC-00359","2024-01-27","CLABE","Saturación de cola",211,431857.07,51,TRUE,5,1.7,12
+"INC-00360","2024-01-04","CLABE","Cambio de versión",19,55849.49,28,TRUE,9,0.93,0
+"INC-00361","2024-01-18","CLABE","Validación de cuenta",8,9475.79,26,TRUE,10,0.87,0
+"INC-00362","2024-01-07","CLABE","Saturación de cola",28,44297.96,32,TRUE,4,1.07,1
+"INC-00363","2024-01-13","CLABE","Intermitencia de enlace",72,89533.54,109,FALSE,24,3.63,5
+"INC-00364","2024-01-17","CLABE","Error de conciliación",38,89442.96,83,TRUE,16,2.77,4
+"INC-00365","2024-01-22","CLABE","Intermitencia de enlace",65,145831.51,29,FALSE,18,0.97,4
+"INC-00366","2024-01-21","CLABE","Saturación de cola",33,81946.65,50,TRUE,4,1.67,2
+"INC-00367","2024-01-29","CLABE","Saturación de cola",7,10110.89,68,TRUE,4,2.27,1
+"INC-00368","2024-01-30","CLABE","Cambio de versión",213,419710.62,41,TRUE,9,1.37,10
+"INC-00369","2024-01-07","CLABE","Réplica rezagada",295,631545.98,330,FALSE,38,16.5,86
+"INC-00370","2024-01-30","CLABE","Réplica rezagada",613,2150345.08,99,TRUE,3,4.95,50
+"INC-00371","2024-01-30","CLABE","Intermitencia de enlace",29,88700.36,37,FALSE,20,1.23,1
+"INC-00372","2024-01-18","CLABE","Réplica rezagada",85,155034.07,96,FALSE,43,3.2,7
+"INC-00373","2024-01-21","CLABE","Réplica rezagada",43,49534.2,45,TRUE,4,1.5,1
+"INC-00374","2024-01-05","CLABE","Réplica rezagada",1670,1465117.1,138,TRUE,6,9.2,195
+"INC-00375","2024-01-07","CLABE","Réplica rezagada",941,2657466.37,142,TRUE,16,9.47,123
+"INC-00376","2024-01-20","Tarjeta","Intermitencia de enlace",9,7044.18,20,TRUE,4,0.67,1
+"INC-00377","2024-01-19","Tarjeta ","Réplica rezagada",632,730135.69,66,FALSE,12,3.3,50
+"INC-00378","2024-01-14","Tarjeta","Intermitencia de enlace",46,33155.85,41,TRUE,6,1.37,1
+"INC-00379","2024-01-20","Tarjeta","Error de conciliación",13,54295.26,40,TRUE,12,1.33,0
+"INC-00380","2024-01-22","Tarjeta","Réplica rezagada",51,62520.82,184,FALSE,58,9.2,3
+"INC-00381","2024-01-22","Tarjeta","Saturación de cola",8,46210.19,28,TRUE,9,0.93,0
+"INC-00382","2024-01-16","Tarjeta","Saturación de cola",41,44069.71,60,TRUE,5,2,0
+"INC-00383","2024-01-05","Tarjeta","Réplica rezagada",281,381883.83,193,TRUE,7,9.65,34
+"INC-00384","2024-01-03","Tarjeta","Intermitencia de enlace",60,31773.62,30,FALSE,18,1,2
+"INC-00385","2024-01-15","Tarjeta","Réplica rezagada",465,273793.76,105,TRUE,5,5.25,62
+"INC-00386","2024-01-24","Tarjeta","Saturación de cola",104,78217.25,66,TRUE,14,2.2,5
+"INC-00387","2024-01-19","Tarjeta","Validación de cuenta",7,9560.43,33,FALSE,13,1.1,1
+"INC-00388","2024-01-02","Celular","Cambio de versión",4,3567.32,25,TRUE,2,0.83,0
+"INC-00389","2024-01-19","Celular","Saturación de cola",11,11585.74,36,FALSE,12,1.2,1
+"INC-00390","2024-01-01","Celular","Error de conciliación",4,2305.89,53,TRUE,9,1.77,0
+"INC-00391","2024-01-19","Celular","Saturación de cola",116,25030.06,117,FALSE,25,3.9,14
+"INC-00392","2024-01-17","Celular","Saturación de cola",32,19187.62,76,FALSE,31,2.53,4
+"INC-00393","2024-01-09","Celular","Saturación de cola",6,4760.06,36,TRUE,19,1.2,0
+"INC-00394","2024-01-04","Celular","Saturación de cola",39,40561.89,32,TRUE,12,1.07,1
+"INC-00395","2024-02-16","CLABE","Error de conciliación",49,101845.16,27,TRUE,5,0.9,1
+"INC-00396","2024-02-01","CLABE","Saturación de cola",65,67671.85,34,TRUE,8,1.13,7
+"INC-00397","2024-02-27","CLABE","Error de conciliación",6,6413.79,64,FALSE,14,2.13,0
+"INC-00398","2024-02-07","CLABE","Réplica rezagada",370,579690.67,99,TRUE,2,4.95,37
+"INC-00399","2024-02-22","CLABE","Réplica rezagada",267,670220.39,134,TRUE,3,6.7,38
+"INC-00400","2024-02-01","CLABE","Saturación de cola",5,6527.66,11,TRUE,2,0.37,0
+"INC-00401","2024-02-13","CLABE","Saturación de cola",13,22912.84,26,TRUE,5,0.87,0
+"INC-00402","2024-02-24","CLABE","Validación de cuenta",4,6710.24,10,TRUE,5,0.33,0
+"INC-00403","2024-02-03","CLABE","Réplica rezagada",725,2496171.83,62,FALSE,14,3.1,37
+"INC-00404","2024-02-18","CLABE","Error de conciliación",34,57997.72,95,TRUE,4,3.17,3
+"INC-00405","2024-02-23","CLABE","Error de conciliación",36,29495.74,68,TRUE,9,2.27,1
+"INC-00406","2024-02-27","CLABE","Error de conciliación",99,189430.02,81,FALSE,34,2.7,9
+"INC-00407","2024-02-28","CLABE","Cambio de versión",1034,1745387.65,161,TRUE,2,10.73,149
+"INC-00408","2024-02-23","Tarjeta","Réplica rezagada",372,681836.52,124,TRUE,5,8.27,36
+"INC-00409","2024-02-16","Tarjeta","Intermitencia de enlace",4,2985.62,42,TRUE,4,1.4,0
+"INC-00410","2024-02-12","Tarjeta","Error de conciliación",16,15775.87,39,TRUE,13,1.3,0
+"INC-00411","2024-02-13","Tarjeta","Validación de cuenta",9,8487.31,24,FALSE,16,0.8,1
+"INC-00412","2024-02-09","Celular","Saturación de cola",49,31142.15,36,TRUE,16,1.2,3
+"INC-00413","2024-02-18","Celular","Saturación de cola",25,14453.15,34,TRUE,4,1.13,2
+"INC-00414","2024-02-25","Celular","Validación de cuenta",1,1166,54,FALSE,43,1.8,0
+"INC-00415","2024-02-14","Celular","Saturación de cola",7,1745.66,31,TRUE,2,1.03,0
+"INC-00416","2024-02-01","Celular","Error de conciliación",2,2906.89,45,TRUE,16,1.5,1
+"INC-00417","2024-02-15","Celular","Error de conciliación",9,14168.18,99,TRUE,10,3.3,0
+"INC-00418","2024-03-15","CLABE","Validación de cuenta",32,342080.67,42,FALSE,34,1.4,2
+"INC-00419","2024-03-09","CLABE","Réplica rezagada",45,156426.69,109,FALSE,51,3.63,5
+"INC-00420","2024-03-17","CLABE","Saturación de cola",330,1242122.03,73,FALSE,28,3.65,19
+"INC-00421","2024-03-23","CLABE","Saturación de cola",18,53366.63,65,FALSE,10,2.17,2
+"INC-00422","2024-03-17","CLABE","Intermitencia de enlace",26,60883.65,25,TRUE,3,0.83,2
+"INC-00423","2024-03-05","CLABE","Saturación de cola",63,94561.6,45,TRUE,6,1.5,1
+"INC-00424","2024-03-27","CLABE ","Saturación de cola",105,228408.43,88,FALSE,26,2.93,8
+"INC-00425","2024-03-18","CLABE","Error de conciliación",10,14805.82,74,TRUE,19,2.47,1
+"INC-00426","2024-03-08","Tarjeta","Validación de cuenta",4,13865.13,30,FALSE,16,1,0
+"INC-00427","2024-03-15","Tarjeta","Error de conciliación",18,42410.86,40,FALSE,13,1.33,3
+"INC-00428","2024-03-11","Tarjeta","Error de conciliación",18,21874.2,48,TRUE,8,1.6,1
+"INC-00429","2024-03-29","Tarjeta","Cambio de versión",151,90071.6,48,TRUE,5,1.6,12
+"INC-00430","2024-03-27","Tarjeta","Validación de cuenta",9,14547.79,33,TRUE,6,1.1,0
+"INC-00431","2024-03-27","Tarjeta","Error de conciliación",8,19353.34,24,TRUE,4,0.8,0
+"INC-00432","2024-03-19","Tarjeta","Réplica rezagada",13,11478.78,109,FALSE,34,3.63,0
+"INC-00433","2024-03-21","Tarjeta","Saturación de cola",33,26027.02,47,TRUE,2,1.57,3
+"INC-00434","2024-03-05","Celular","Saturación de cola",14,4913,30,TRUE,6,1,1
+"INC-00435","2024-03-23","Celular","Error de conciliación",24,34459.99,173,TRUE,3,8.65,2
+"INC-00436","2024-03-20","Celular","Cambio de versión",17,19522.47,97,FALSE,67,3.23,2
+"INC-00437","2024-03-31","Celular","Error de conciliación",16,13474.58,65,TRUE,12,2.17,1
+"INC-00438","2024-04-05","CLABE","Intermitencia de enlace",29,25110,18,TRUE,9,0.6,0
+"INC-00439","2024-04-19","CLABE","Error de conciliación",56,70629.5,29,TRUE,9,0.97,1
+"INC-00440","2024-04-19","CLABE","Cambio de versión",61,151022.6,56,TRUE,25,1.87,3
+"INC-00441","2024-04-29","CLABE","Réplica rezagada",169,232355.09,118,FALSE,32,3.93,18
+"INC-00442","2024-04-17","CLABE","Réplica rezagada",1188,2109410.93,126,TRUE,4,8.4,123
+"INC-00443","2024-04-12","CLABE","Réplica rezagada",498,1243710.35,106,TRUE,2,5.3,47
+"INC-00444","2024-04-11","CLABE","Intermitencia de enlace",10,6624.43,32,TRUE,20,1.07,0
+"INC-00445","2024-04-30","CLABE","Intermitencia de enlace",16,45996.4,22,TRUE,10,0.73,1
+"INC-00446","2024-04-13","CLABE","Validación de cuenta",3,8390.69,28,TRUE,3,0.93,0
+"INC-00447","2024-04-08","CLABE","Error de conciliación",15,30178.06,29,TRUE,6,0.97,0
+"INC-00448","2024-04-11","CLABE","Réplica rezagada",561,1469329.37,106,TRUE,5,5.3,57
+"INC-00449","2024-04-10","CLABE","Validación de cuenta",8,17982.93,18,TRUE,7,0.6,0
+"INC-00450","2024-04-18","CLABE","Cambio de versión",137,216872.96,82,TRUE,3,2.73,7
+"INC-00451","2024-04-23","CLABE","Validación de cuenta",5,7021.12,17,TRUE,3,0.57,0
+"INC-00452","2024-04-21","CLABE","Intermitencia de enlace",60,290939.98,40,FALSE,20,1.33,5
+"INC-00453","2024-04-27","Tarjeta","Réplica rezagada",226,453853.28,50,TRUE,7,1.67,22
+"INC-00454","2024-04-09","Tarjeta","Saturación de cola",8,4122.79,50,FALSE,18,1.67,0
+"INC-00455","2024-04-13","Tarjeta","Validación de cuenta",1,2310.73,43,FALSE,22,1.43,0
+"INC-00456","2024-04-09","Tarjeta","Cambio de versión",95,96939.05,39,TRUE,2,1.3,2
+"INC-00457","2024-04-07","Tarjeta","Validación de cuenta",9,7094.71,20,TRUE,5,0.67,1
+"INC-00458","2024-04-08","Tarjeta","Intermitencia de enlace",42,26106.32,49,TRUE,2,1.63,1
+"INC-00459","2024-04-27","Tarjeta","Error de conciliación",15,30143.61,196,TRUE,7,9.8,4
+"INC-00460","2024-04-26","Tarjeta","Intermitencia de enlace",449,241296.96,97,FALSE,36,4.85,33
+"INC-00461","2024-04-25","Tarjeta","Cambio de versión",696,839280.91,120,FALSE,31,6,74
+"INC-00462","2024-04-29","Celular","Cambio de versión",91,158633.53,242,FALSE,14,12.1,20
+"INC-00463","2024-04-23","Celular","Saturación de cola",18,7670.36,49,TRUE,5,1.63,1
+"INC-00464","2024-04-06","Celular","Validación de cuenta",1,2423.65,117,FALSE,106,3.9,0
+"INC-00465","2024-05-06","CLABE","Réplica rezagada",68,164491.18,82,TRUE,12,2.73,4
+"INC-00466","2024-05-14","CLABE","Saturación de cola",11,28396.68,25,TRUE,13,0.83,0
+"INC-00467","2024-05-05","CLABE","Réplica rezagada",244,455747,91,TRUE,4,3.03,29
+"INC-00468","2024-05-07","CLABE","Réplica rezagada",375,333766.28,75,TRUE,13,3.75,30
+"INC-00469","2024-05-08","CLABE","Réplica rezagada",1170,2715638.58,210,FALSE,15,14,219
+"INC-00470","2024-05-08","CLABE","Validación de cuenta",18,89592.16,37,FALSE,19,1.23,0
+"INC-00471","2024-05-10","CLABE ","Saturación de cola",79,114476.77,25,TRUE,6,0.83,4
+"INC-00472","2024-05-31","CLABE","Error de conciliación",33,34355.29,24,TRUE,4,0.8,0
+"INC-00473","2024-05-24","CLABE","Cambio de versión",281,1405310.41,216,FALSE,28,10.8,53
+"INC-00474","2024-05-04","CLABE","Error de conciliación",2,4959.47,26,TRUE,10,0.87,0
+"INC-00475","2024-05-07","CLABE","Error de conciliación",10,18054.26,46,TRUE,5,1.53,1
+"INC-00476","2024-05-04","CLABE","Réplica rezagada",173,222615.48,106,TRUE,5,3.53,16
+"INC-00477","2024-05-04","CLABE","Validación de cuenta",12,23772.13,20,TRUE,6,0.67,0
+"INC-00478","2024-05-08","CLABE","Validación de cuenta",9,7122.06,23,TRUE,6,0.77,0
+"INC-00479","2024-05-18","CLABE","Error de conciliación",15,53697.38,53,TRUE,4,1.77,0
+"INC-00480","2024-05-29","Tarjeta","Saturación de cola",33,22352.7,19,TRUE,7,0.63,1
+"INC-00481","2024-05-21","Tarjeta","Saturación de cola",44,41500.84,99,FALSE,45,3.3,5
+"INC-00482","2024-05-26","Tarjeta","Validación de cuenta",1,1980.81,18,TRUE,3,0.6,0
+"INC-00483","2024-05-15","Tarjeta","Saturación de cola",27,40741.39,68,FALSE,17,2.27,1
+"INC-00484","2024-05-16","Tarjeta","Error de conciliación",6,7393.88,72,TRUE,8,2.4,1
+"INC-00485","2024-05-09","Tarjeta","Saturación de cola",23,7474.09,125,FALSE,98,6.25,5
+"INC-00486","2024-05-01","Tarjeta","Saturación de cola",8,4669.67,46,TRUE,4,1.53,1
+"INC-00487","2024-05-06","Tarjeta","Intermitencia de enlace",8,15648.26,21,TRUE,2,0.7,0
+"INC-00488","2024-05-15","Tarjeta","Cambio de versión",28,16629.8,51,TRUE,10,1.7,2
+"INC-00489","2024-05-30","Tarjeta","Cambio de versión",96,68826.53,65,TRUE,24,2.17,1
+"INC-00490","2024-05-21","Tarjeta","Error de conciliación",16,30220.13,17,TRUE,2,0.57,0
+"INC-00491","2024-05-17","Tarjeta","Validación de cuenta",2,1540.94,17,TRUE,6,0.57,0
+"INC-00492","2024-05-19","Tarjeta","Error de conciliación",11,39956.18,34,TRUE,6,1.13,0
+"INC-00493","2024-05-04","Tarjeta","Intermitencia de enlace",15,35563.54,23,TRUE,6,0.77,0
+"INC-00494","2024-05-21","Celular","Réplica rezagada",55,43831.76,118,TRUE,3,3.93,3
+"INC-00495","2024-05-01","Celular","Validación de cuenta",1,827.62,12,FALSE,7,0.4,0
+"INC-00496","2024-05-30","Celular","Intermitencia de enlace",1,1064.29,7,TRUE,3,0.23,0
+"INC-00497","2024-05-06","Celular","Saturación de cola",18,13376.52,23,TRUE,10,0.77,0
+"INC-00498","2024-05-30","Celular","Réplica rezagada",78,133503.74,76,TRUE,6,2.53,2
+"INC-00499","2024-05-21","Celular","Validación de cuenta",1,717.19,44,FALSE,21,1.47,1
+"INC-00500","2024-06-25","CLABE","Saturación de cola",122,274980.17,67,FALSE,46,2.23,8
+"INC-00501","2024-06-09","CLABE","Error de conciliación",15,39021.66,49,FALSE,33,1.63,0
+"INC-00502","2024-06-29","CLABE","Validación de cuenta",4,2815.95,14,TRUE,6,0.47,0
+"INC-00503","2024-06-11","CLABE","Réplica rezagada",1002,1200714.15,159,TRUE,9,10.6,129
+"INC-00504","2024-06-20","CLABE","Saturación de cola",64,48280.53,29,TRUE,17,0.97,3
+"INC-00505","2024-06-18","CLABE","Error de conciliación",17,17102.1,59,FALSE,34,1.97,1
+"INC-00506","2024-06-30","CLABE","Validación de cuenta",2,2838.3,16,TRUE,3,0.53,0
+"INC-00507","2024-06-10","CLABE","Cambio de versión",147,397549.04,44,TRUE,6,1.47,7
+"INC-00508","2024-06-24","CLABE","Réplica rezagada",667,2729082.67,82,TRUE,4,4.1,55
+"INC-00509","2024-06-15","CLABE","Saturación de cola",87,207109.23,31,TRUE,6,1.03,5
+"INC-00510","2024-06-11","CLABE","Saturación de cola",55,182842.19,110,FALSE,70,3.67,3
+"INC-00511","2024-06-27","CLABE","Cambio de versión",276,889320.9,74,TRUE,10,2.47,26
+"INC-00512","2024-06-24","CLABE","Intermitencia de enlace",96,117391.24,19,TRUE,5,0.63,4
+"INC-00513","2024-06-18","Tarjeta","Error de conciliación",21,26151.77,41,TRUE,10,1.37,2
+"INC-00514","2024-06-28","Tarjeta","Saturación de cola",30,31677,19,TRUE,9,0.63,0
+"INC-00515","2024-06-29","Tarjeta","Validación de cuenta",2,2745.2,45,FALSE,33,1.5,0
+"INC-00516","2024-06-16","Tarjeta","Saturación de cola",71,33351.62,37,TRUE,3,1.23,4
+"INC-00517","2024-06-25","Tarjeta","Cambio de versión",141,103477.27,33,TRUE,4,1.1,8
+"INC-00518","2024-06-28","Celular ","Validación de cuenta",2,365,32,TRUE,14,1.07,0
+"INC-00519","2024-06-02","Celular","Error de conciliación",23,18539.92,64,TRUE,9,2.13,1
+"INC-00520","2024-06-04","Celular","Intermitencia de enlace",25,13849.52,44,FALSE,28,1.47,0
+"INC-00521","2024-07-31","CLABE","Intermitencia de enlace",11,43862.89,39,TRUE,10,1.3,0
+"INC-00522","2024-07-21","CLABE","Saturación de cola",114,566448.23,57,FALSE,38,1.9,2
+"INC-00523","2024-07-26","CLABE","Error de conciliación",36,48956.82,27,TRUE,3,0.9,1
+"INC-00524","2024-07-24","CLABE","Intermitencia de enlace",14,14302.64,26,TRUE,6,0.87,0
+"INC-00525","2024-07-16","CLABE","Cambio de versión",12,17210.38,172,FALSE,31,8.6,3
+"INC-00526","2024-07-05","CLABE","Saturación de cola",123,613085.45,30,TRUE,13,1,5
+"INC-00527","2024-07-27","CLABE","Intermitencia de enlace",97,130474.75,27,TRUE,11,0.9,3
+"INC-00528","2024-07-11","CLABE","Réplica rezagada",7,35935,53,TRUE,11,1.77,0
+"INC-00529","2024-07-29","CLABE","Réplica rezagada",1454,2493117.71,171,TRUE,11,11.4,227
+"INC-00530","2024-07-23","CLABE","Saturación de cola",284,1202980.94,77,FALSE,16,2.57,20
+"INC-00531","2024-07-06","CLABE","Validación de cuenta",4,8906.49,36,TRUE,13,1.2,0
+"INC-00532","2024-07-20","CLABE","Intermitencia de enlace",38,34116.09,38,TRUE,4,1.27,5
+"INC-00533","2024-07-19","CLABE","Error de conciliación",42,48562.86,67,TRUE,18,2.23,1
+"INC-00534","2024-07-15","Tarjeta","Intermitencia de enlace",54,57522.02,80,TRUE,10,2.67,4
+"INC-00535","2024-07-27","Tarjeta","Validación de cuenta",2,2708.41,21,TRUE,9,0.7,1
+"INC-00536","2024-07-19","Tarjeta","Error de conciliación",6,5066.91,49,TRUE,7,1.63,0
+"INC-00537","2024-07-20","Tarjeta","Saturación de cola",10,19941.38,129,TRUE,9,6.45,1
+"INC-00538","2024-07-16","Celular","Réplica rezagada",51,57859.03,97,FALSE,16,3.23,6
+"INC-00539","2024-07-05","Celular","Error de conciliación",4,2481.53,44,TRUE,7,1.47,0
+"INC-00540","2024-07-02","Celular","Validación de cuenta",2,2428.29,12,TRUE,3,0.4,0
+"INC-00541","2024-08-19","CLABE","Error de conciliación",42,268029.26,37,TRUE,3,1.23,1
+"INC-00542","2024-08-12","CLABE","Error de conciliación",14,40096.8,60,FALSE,15,2,0
+"INC-00543","2024-08-15","CLABE","Saturación de cola",10,20075.32,29,TRUE,4,0.97,0
+"INC-00544","2024-08-04","CLABE","Réplica rezagada",568,986453.51,126,FALSE,42,8.4,76
+"INC-00545","2024-08-05","CLABE","Validación de cuenta",5,4338.42,16,TRUE,11,0.53,0
+"INC-00546","2024-08-17","CLABE","Intermitencia de enlace",22,46917.89,21,TRUE,3,0.7,1
+"INC-00547","2024-08-06","CLABE","Validación de cuenta",1,1659.64,21,TRUE,5,0.7,0
+"INC-00548","2024-08-18","CLABE","Saturación de cola",15,42829.39,26,TRUE,3,0.87,1
+"INC-00549","2024-08-10","CLABE","Saturación de cola",30,66638.65,22,TRUE,8,0.73,1
+"INC-00550","2024-08-07","CLABE","Saturación de cola",50,73543.08,39,TRUE,3,1.3,3
+"INC-00551","2024-08-03","CLABE","Réplica rezagada",28,105659.09,51,TRUE,7,1.7,2
+"INC-00552","2024-08-07","CLABE","Intermitencia de enlace",18,20472.88,61,FALSE,14,2.03,0
+"INC-00553","2024-08-16","CLABE","Intermitencia de enlace",33,37771.17,17,TRUE,11,0.57,0
+"INC-00554","2024-08-14","CLABE","Validación de cuenta",10,18648.86,32,TRUE,6,1.07,1
+"INC-00555","2024-08-02","CLABE","Saturación de cola",152,208583.29,82,TRUE,6,2.73,11
+"INC-00556","2024-08-28","CLABE","Cambio de versión",145,230692.48,78,TRUE,12,2.6,18
+"INC-00557","2024-08-08","Tarjeta","Intermitencia de enlace",2,2066.56,14,TRUE,4,0.47,0
+"INC-00558","2024-08-14","Tarjeta","Réplica rezagada",611,265905.68,97,TRUE,3,4.85,59
+"INC-00559","2024-08-11","Tarjeta","Réplica rezagada",441,174306.49,90,TRUE,16,4.5,29
+"INC-00560","2024-08-26","Tarjeta","Error de conciliación",13,14960.22,42,TRUE,5,1.4,1
+"INC-00561","2024-08-24","Celular","Saturación de cola",10,6764.71,38,TRUE,8,1.27,0
+"INC-00562","2024-08-28","Celular","Cambio de versión",18,16059.22,63,FALSE,27,2.1,1
+"INC-00563","2024-08-26","Celular","Validación de cuenta",1,474.16,36,FALSE,34,1.2,0
+"INC-00564","2024-08-30","Celular","Validación de cuenta",4,2943.58,20,TRUE,8,0.67,0
+"INC-00565","2024-08-14","Celular ","Saturación de cola",26,27488.62,38,TRUE,13,1.27,0
+"INC-00566","2024-09-28","CLABE","Error de conciliación",32,110782.46,48,TRUE,4,1.6,1
+"INC-00567","2024-09-10","CLABE","Saturación de cola",53,166481.82,52,TRUE,9,1.73,1
+"INC-00568","2024-09-16","CLABE","Error de conciliación",92,289632.12,59,TRUE,3,1.97,7
+"INC-00569","2024-09-19","CLABE","Error de conciliación",165,1127548.21,135,TRUE,3,6.75,24
+"INC-00570","2024-09-02","CLABE","Error de conciliación",3,9377.5,46,TRUE,11,1.53,0
+"INC-00571","2024-09-12","CLABE","Saturación de cola",401,1057645.6,49,TRUE,10,2.45,22
+"INC-00572","2024-09-07","CLABE","Error de conciliación",110,295128.97,92,FALSE,47,3.07,12
+"INC-00573","2024-09-06","CLABE","Réplica rezagada",817,1650032.77,203,TRUE,2,13.53,151
+"INC-00574","2024-09-26","CLABE","Réplica rezagada",257,359904.69,40,TRUE,12,1.33,13
+"INC-00575","2024-09-27","CLABE","Validación de cuenta",2,4448.94,32,TRUE,10,1.07,0
+"INC-00576","2024-09-06","CLABE","Intermitencia de enlace",46,41838.58,42,FALSE,14,1.4,2
+"INC-00577","2024-09-11","CLABE","Saturación de cola",100,65099.99,51,TRUE,6,1.7,6
+"INC-00578","2024-09-05","Tarjeta","Validación de cuenta",13,20761.48,41,FALSE,20,1.37,0
+"INC-00579","2024-09-22","Tarjeta","Validación de cuenta",4,5738.32,13,TRUE,8,0.43,1
+"INC-00580","2024-09-28","Tarjeta","Cambio de versión",78,196515.56,99,FALSE,36,3.3,13
+"INC-00581","2024-09-13","Tarjeta","Error de conciliación",7,7165.84,79,FALSE,27,2.63,1
+"INC-00582","2024-09-13","Tarjeta","Error de conciliación",5,3306.49,16,TRUE,3,0.53,0
+"INC-00583","2024-09-07","Tarjeta","Réplica rezagada",332,333524.83,217,TRUE,14,14.47,62
+"INC-00584","2024-09-28","Tarjeta","Réplica rezagada",138,132541.75,34,TRUE,10,1.13,6
+"INC-00585","2024-09-13","Tarjeta","Saturación de cola",26,53498.92,21,TRUE,3,0.7,0
+"INC-00586","2024-09-27","Tarjeta","Validación de cuenta",2,2965.42,33,FALSE,16,1.1,0
+"INC-00587","2024-09-17","Celular","Intermitencia de enlace",5,3839.6,16,TRUE,9,0.53,0
+"INC-00588","2024-09-07","Celular","Error de conciliación",8,1532.41,57,TRUE,8,1.9,1
+"INC-00589","2024-09-02","Celular","Réplica rezagada",65,48519.6,90,TRUE,6,3,7
+"INC-00590","2024-09-22","Celular","Cambio de versión",3,2634.96,50,TRUE,5,1.67,1
+"INC-00591","2024-10-19","CLABE","Saturación de cola",55,119388.22,48,TRUE,7,1.6,1
+"INC-00592","2024-10-07","CLABE","Saturación de cola",62,462525.24,23,TRUE,3,0.77,2
+"INC-00593","2024-10-12","CLABE","Intermitencia de enlace",25,27301.03,19,TRUE,9,0.63,0
+"INC-00594","2024-10-30","CLABE","Cambio de versión",97,332428.55,154,TRUE,3,7.7,18
+"INC-00595","2024-10-29","CLABE","Réplica rezagada",677,926855.6,178,FALSE,73,11.87,98
+"INC-00596","2024-10-08","CLABE","Error de conciliación",8,27930.58,42,TRUE,2,1.4,0
+"INC-00597","2024-10-29","CLABE","Validación de cuenta",11,14770.79,20,TRUE,12,0.67,0
+"INC-00598","2024-10-03","CLABE","Error de conciliación",220,916022.25,61,TRUE,19,2.03,10
+"INC-00599","2024-10-13","CLABE","Cambio de versión",513,855749.58,46,FALSE,25,2.3,25
+"INC-00600","2024-10-09","CLABE","Réplica rezagada",181,330208.12,109,TRUE,8,3.63,29
+"INC-00601","2024-10-18","CLABE","Réplica rezagada",67,43267.86,22,TRUE,6,0.73,1
+"INC-00602","2024-10-01","Tarjeta","Saturación de cola",251,121200.5,135,FALSE,57,6.75,30
+"INC-00603","2024-10-28","Tarjeta","Intermitencia de enlace",31,78483.76,21,TRUE,7,0.7,1
+"INC-00604","2024-10-02","Tarjeta","Réplica rezagada",31,12781.84,43,TRUE,10,1.43,1
+"INC-00605","2024-10-20","Tarjeta","Saturación de cola",15,31165.5,16,TRUE,2,0.53,2
+"INC-00606","2024-10-21","Tarjeta","Intermitencia de enlace",14,17431.18,15,TRUE,7,0.5,0
+"INC-00607","2024-10-02","Tarjeta","Saturación de cola",34,63747.48,86,TRUE,8,2.87,4
+"INC-00608","2024-10-26","Tarjeta","Validación de cuenta",2,1838.02,10,TRUE,3,0.33,0
+"INC-00609","2024-10-09","Tarjeta","Error de conciliación",28,25881.25,32,TRUE,13,1.07,3
+"INC-00610","2024-10-13","Celular","Réplica rezagada",166,161053.99,506,TRUE,14,25.3,55
+"INC-00611","2024-11-24","CLABE","Saturación de cola",2,2328.79,30,TRUE,4,1,0
+"INC-00612","2024-11-06","CLABE ","Error de conciliación",33,95656.17,125,TRUE,19,6.25,4
+"INC-00613","2024-11-10","CLABE","Error de conciliación",61,128016.45,54,TRUE,5,1.8,4
+"INC-00614","2024-11-07","CLABE","Intermitencia de enlace",42,165634.52,64,FALSE,43,2.13,4
+"INC-00615","2024-11-12","CLABE","Réplica rezagada",64,121398.07,29,TRUE,5,0.97,0
+"INC-00616","2024-11-05","CLABE","Validación de cuenta",4,5193.79,24,TRUE,17,0.8,0
+"INC-00617","2024-11-07","CLABE","Cambio de versión",29,28844.96,165,FALSE,28,8.25,6
+"INC-00618","2024-11-11","CLABE","Réplica rezagada",441,1760510.54,84,TRUE,5,4.2,35
+"INC-00619","2024-11-23","CLABE","Saturación de cola",86,105381.9,22,TRUE,6,0.73,3
+"INC-00620","2024-11-11","CLABE","Cambio de versión",513,571123.45,234,TRUE,4,15.6,104
+"INC-00621","2024-11-11","CLABE","Validación de cuenta",4,13667.68,21,TRUE,7,0.7,0
+"INC-00622","2024-11-18","CLABE","Error de conciliación",40,37790.46,60,TRUE,6,2,1
+"INC-00623","2024-11-14","CLABE","Error de conciliación",22,56000.01,46,FALSE,19,1.53,4
+"INC-00624","2024-11-26","Tarjeta","Validación de cuenta",2,2307.72,13,TRUE,2,0.43,0
+"INC-00625","2024-11-07","Tarjeta","Intermitencia de enlace",35,37213,23,TRUE,12,0.77,1
+"INC-00626","2024-11-25","Tarjeta","Error de conciliación",12,15051.26,32,TRUE,2,1.07,1
+"INC-00627","2024-11-08","Tarjeta","Error de conciliación",9,3953.75,23,TRUE,11,0.77,0
+"INC-00628","2024-11-20","Tarjeta","Cambio de versión",803,429405.83,147,FALSE,82,9.8,112
+"INC-00629","2024-11-04","Tarjeta","Error de conciliación",5,8964.47,25,TRUE,3,0.83,1
+"INC-00630","2024-11-26","Celular","Réplica rezagada",122,69175.36,120,TRUE,10,4,16
+"INC-00631","2024-12-31","CLABE","Error de conciliación",91,127010.85,59,TRUE,7,1.97,10
+"INC-00632","2024-12-01","CLABE","Error de conciliación",58,106774.35,60,TRUE,10,2,0
+"INC-00633","2024-12-07","CLABE","Validación de cuenta",32,42801.04,38,TRUE,2,1.27,0
+"INC-00634","2024-12-14","CLABE","Réplica rezagada",190,340823.21,113,TRUE,7,3.77,15
+"INC-00635","2024-12-23","CLABE","Saturación de cola",19,49322.94,40,TRUE,14,1.33,1
+"INC-00636","2024-12-07","CLABE","Saturación de cola",94,131378.14,28,TRUE,5,0.93,6
+"INC-00637","2024-12-20","CLABE","Validación de cuenta",15,19898.53,45,FALSE,29,1.5,0
+"INC-00638","2024-12-25","CLABE","Error de conciliación",256,498404.94,52,TRUE,3,1.73,16
+"INC-00639","2024-12-27","CLABE","Saturación de cola",74,174029.25,30,TRUE,3,1,7
+"INC-00640","2024-12-23","CLABE","Intermitencia de enlace",35,102832.9,36,TRUE,7,1.2,3
+"INC-00641","2024-12-12","CLABE","Error de conciliación",58,83809.37,45,TRUE,11,1.5,0
+"INC-00642","2024-12-30","CLABE","Saturación de cola",101,395590.19,81,FALSE,29,2.7,7
+"INC-00643","2024-12-27","CLABE","Réplica rezagada",1038,1119095.1,102,TRUE,6,5.1,105
+"INC-00644","2024-12-19","Tarjeta","Intermitencia de enlace",38,31219.39,22,TRUE,10,0.73,1
+"INC-00645","2024-12-08","Tarjeta","Validación de cuenta",1,1107.65,12,TRUE,8,0.4,0
+"INC-00646","2024-12-16","Tarjeta","Cambio de versión",243,348986.35,75,TRUE,4,2.5,15
+"INC-00647","2024-12-02","Tarjeta","Saturación de cola",23,68676.45,29,TRUE,11,0.97,0
+"INC-00648","2024-12-22","Tarjeta","Intermitencia de enlace",32,30989.36,53,TRUE,6,1.77,2
+"INC-00649","2024-12-06","Tarjeta","Saturación de cola",32,50199.85,37,FALSE,22,1.23,1
+"INC-00650","2024-12-13","Tarjeta","Validación de cuenta",7,10397.98,32,TRUE,24,1.07,0
+"INC-00651","2024-12-09","Celular","Intermitencia de enlace",14,15488.29,35,TRUE,6,1.17,1
+"INC-00652","2024-12-20","Celular","Saturación de cola",31,13245.05,61,TRUE,7,2.03,0
+"INC-00653","2024-12-17","Celular","Cambio de versión",26,32300.83,34,TRUE,3,1.13,1
+"INC-00654","2024-12-26","Celular","Saturación de cola",2,482.37,13,TRUE,7,0.43,0
+"INC-00655","2025-01-17","CLABE","Intermitencia de enlace",9,20569.24,21,TRUE,3,0.7,0
+"INC-00656","2025-01-13","CLABE","Validación de cuenta",6,11125.1,20,TRUE,9,0.67,0
+"INC-00657","2025-01-15","CLABE","Intermitencia de enlace",49,66006.74,47,TRUE,2,1.57,3
+"INC-00658","2025-01-12","CLABE","Réplica rezagada",711,1133326.96,77,TRUE,3,3.85,60
+"INC-00659","2025-01-16","CLABE ","Error de conciliación",35,63392.94,31,TRUE,6,1.03,0
+"INC-00660","2025-01-30","CLABE","Saturación de cola",22,34446.75,14,TRUE,6,0.47,0
+"INC-00661","2025-01-01","CLABE","Saturación de cola",54,173669.02,23,TRUE,10,0.77,2
+"INC-00662","2025-01-06","CLABE","Réplica rezagada",401,546033.28,62,TRUE,4,3.1,25
+"INC-00663","2025-01-14","CLABE","Réplica rezagada",1053,1203513.61,80,FALSE,21,4,88
+"INC-00664","2025-01-05","CLABE","Validación de cuenta",4,9696.9,16,TRUE,7,0.53,0
+"INC-00665","2025-01-05","CLABE","Saturación de cola",25,40508.8,16,TRUE,2,0.53,1
+"INC-00666","2025-01-20","CLABE","Intermitencia de enlace",138,85693.81,50,FALSE,32,1.67,9
+"INC-00667","2025-01-30","CLABE","Validación de cuenta",6,8241.38,26,TRUE,6,0.87,0
+"INC-00668","2025-01-17","CLABE","Error de conciliación",23,35219.88,47,TRUE,10,1.57,2
+"INC-00669","2025-01-19","Tarjeta","Validación de cuenta",2,4148.44,16,TRUE,6,0.53,0
+"INC-00670","2025-01-18","Tarjeta","Réplica rezagada",192,565804.37,107,TRUE,2,3.57,24
+"INC-00671","2025-01-18","Tarjeta","Saturación de cola",88,134230.5,66,FALSE,19,2.2,10
+"INC-00672","2025-01-16","Tarjeta","Intermitencia de enlace",6,5452.28,11,TRUE,3,0.37,1
+"INC-00673","2025-01-23","Tarjeta","Intermitencia de enlace",5,6144.49,16,TRUE,4,0.53,0
+"INC-00674","2025-01-05","Tarjeta","Error de conciliación",2,3970.05,32,TRUE,5,1.07,0
+"INC-00675","2025-01-01","Tarjeta","Réplica rezagada",454,177918.08,71,TRUE,6,3.55,28
+"INC-00676","2025-01-30","Celular","Error de conciliación",16,8139.55,40,TRUE,6,1.33,2
+"INC-00677","2025-01-21","Celular","Réplica rezagada",33,15917.15,252,TRUE,4,12.6,11
+"INC-00678","2025-01-17","Celular","Saturación de cola",5,2612.09,41,TRUE,9,1.37,0
+"INC-00679","2025-02-22","CLABE","Saturación de cola",60,158252.18,31,TRUE,9,1.03,2
+"INC-00680","2025-02-16","CLABE","Réplica rezagada",2378,4637264.58,317,TRUE,5,21.13,682
+"INC-00681","2025-02-25","CLABE","Validación de cuenta",6,9789.56,23,TRUE,8,0.77,0
+"INC-00682","2025-02-21","CLABE","Validación de cuenta",4,11124.48,31,FALSE,15,1.03,0
+"INC-00683","2025-02-02","CLABE","Saturación de cola",13,18589.67,28,TRUE,8,0.93,0
+"INC-00684","2025-02-16","CLABE","Intermitencia de enlace",18,38736.82,16,TRUE,3,0.53,1
+"INC-00685","2025-02-16","CLABE","Intermitencia de enlace",23,8813.7,25,TRUE,10,0.83,1
+"INC-00686","2025-02-18","CLABE","Intermitencia de enlace",68,104842.07,95,TRUE,5,3.17,3
+"INC-00687","2025-02-21","CLABE","Réplica rezagada",603,1194969.62,77,FALSE,34,3.85,41
+"INC-00688","2025-02-04","CLABE","Saturación de cola",10,7822.45,41,TRUE,6,1.37,0
+"INC-00689","2025-02-05","CLABE","Réplica rezagada",218,468107.86,51,TRUE,3,1.7,17
+"INC-00690","2025-02-20","CLABE","Saturación de cola",42,132085.87,156,TRUE,7,7.8,5
+"INC-00691","2025-02-13","CLABE","Validación de cuenta",17,35545.86,39,FALSE,29,1.3,0
+"INC-00692","2025-02-11","CLABE","Réplica rezagada",710,547191.25,74,FALSE,34,3.7,42
+"INC-00693","2025-02-25","Tarjeta","Saturación de cola",81,80959.24,35,TRUE,8,1.17,3
+"INC-00694","2025-02-08","Tarjeta","Réplica rezagada",162,432434.91,148,TRUE,7,7.4,16
+"INC-00695","2025-02-28","Tarjeta","Saturación de cola",66,57079.63,57,TRUE,4,1.9,3
+"INC-00696","2025-02-13","Tarjeta","Intermitencia de enlace",56,63219.76,99,FALSE,68,3.3,4
+"INC-00697","2025-02-20","Tarjeta","Réplica rezagada",170,268518.93,110,TRUE,7,3.67,10
+"INC-00698","2025-02-18","Tarjeta","Cambio de versión",194,77418.3,68,FALSE,14,2.27,9
+"INC-00699","2025-02-06","Tarjeta","Error de conciliación",11,25959.74,91,TRUE,6,3.03,2
+"INC-00700","2025-02-18","Tarjeta","Saturación de cola",155,119810.62,23,TRUE,9,0.77,5
+"INC-00701","2025-02-07","Tarjeta","Réplica rezagada",258,238871.95,66,FALSE,19,2.2,15
+"INC-00702","2025-02-13","Tarjeta","Validación de cuenta",6,8089.5,22,TRUE,4,0.73,0
+"INC-00703","2025-02-22","Tarjeta","Error de conciliación",18,14019.53,94,FALSE,29,3.13,2
+"INC-00704","2025-02-26","Celular","Error de conciliación",2,377.13,32,TRUE,2,1.07,0
+"INC-00705","2025-02-01","Celular","Error de conciliación",2,1083.35,52,FALSE,15,1.73,0
+"INC-00706","2025-02-05","Celular ","Réplica rezagada",10,3857.48,152,FALSE,87,7.6,3
+"INC-00707","2025-02-06","Celular","Validación de cuenta",1,1021.63,30,TRUE,10,1,0
+"INC-00708","2025-03-07","CLABE","Réplica rezagada",266,203938.22,152,TRUE,9,7.6,34
+"INC-00709","2025-03-15","CLABE","Validación de cuenta",9,20337.93,48,FALSE,43,1.6,0
+"INC-00710","2025-03-20","CLABE","Réplica rezagada",98,133267.29,80,TRUE,13,2.67,8
+"INC-00711","2025-03-09","CLABE","Validación de cuenta",3,7446.93,38,TRUE,9,1.27,0
+"INC-00712","2025-03-28","CLABE","Error de conciliación",56,22162.85,29,TRUE,9,0.97,2
+"INC-00713","2025-03-27","CLABE","Validación de cuenta",3,3526.99,9,TRUE,3,0.3,0
+"INC-00714","2025-03-31","CLABE","Intermitencia de enlace",2,5117.31,9,TRUE,2,0.3,0
+"INC-00715","2025-03-07","CLABE","Cambio de versión",7,9532.94,71,TRUE,20,2.37,0
+"INC-00716","2025-03-28","Tarjeta","Saturación de cola",24,23752.94,32,TRUE,4,1.07,1
+"INC-00717","2025-03-06","Tarjeta","Validación de cuenta",8,2183.89,27,TRUE,6,0.9,0
+"INC-00718","2025-03-11","Tarjeta","Error de conciliación",25,19193.02,25,TRUE,6,0.83,0
+"INC-00719","2025-03-03","Tarjeta","Validación de cuenta",16,46490.72,58,TRUE,7,1.93,2
+"INC-00720","2025-03-31","Tarjeta","Saturación de cola",17,38302.77,26,TRUE,2,0.87,1
+"INC-00721","2025-03-19","Tarjeta","Réplica rezagada",97,93102.45,83,TRUE,15,2.77,10
+"INC-00722","2025-03-23","Tarjeta","Error de conciliación",5,2105.99,33,TRUE,9,1.1,0
+"INC-00723","2025-03-21","Tarjeta","Validación de cuenta",2,2225.15,19,TRUE,4,0.63,0
+"INC-00724","2025-03-14","Tarjeta","Intermitencia de enlace",1,3694.76,15,TRUE,3,0.5,0
+"INC-00725","2025-03-29","Tarjeta","Error de conciliación",44,54651.33,92,TRUE,12,3.07,5
+"INC-00726","2025-03-20","Celular","Validación de cuenta",1,589,17,TRUE,8,0.57,0
+"INC-00727","2025-03-02","Celular","Saturación de cola",12,20290.16,46,TRUE,15,1.53,2
+"INC-00728","2025-04-21","CLABE","Réplica rezagada",445,784259.8,73,TRUE,7,3.65,31
+"INC-00729","2025-04-17","CLABE","Validación de cuenta",3,6044.93,32,TRUE,11,1.07,0
+"INC-00730","2025-04-13","CLABE","Réplica rezagada",295,990545.21,141,TRUE,7,7.05,32
+"INC-00731","2025-04-17","CLABE","Saturación de cola",40,70841.28,60,TRUE,6,2,1
+"INC-00732","2025-04-15","CLABE","Error de conciliación",34,113578.08,21,TRUE,3,0.7,2
+"INC-00733","2025-04-06","CLABE","Error de conciliación",56,139599.52,47,FALSE,12,1.57,4
+"INC-00734","2025-04-12","CLABE","Validación de cuenta",4,9921.35,22,TRUE,5,0.73,1
+"INC-00735","2025-04-22","CLABE","Validación de cuenta",5,6213.04,11,TRUE,4,0.37,0
+"INC-00736","2025-04-05","CLABE","Validación de cuenta",4,8190.24,16,TRUE,9,0.53,0
+"INC-00737","2025-04-11","CLABE","Réplica rezagada",1309,1082581.8,121,FALSE,26,8.07,144
+"INC-00738","2025-04-24","CLABE","Intermitencia de enlace",35,104649.5,30,TRUE,7,1,1
+"INC-00739","2025-04-03","CLABE","Cambio de versión",559,926221.54,98,TRUE,3,4.9,41
+"INC-00740","2025-04-02","CLABE","Saturación de cola",83,64735.5,41,TRUE,4,1.37,3
+"INC-00741","2025-04-05","CLABE","Saturación de cola",12,11439.99,102,TRUE,6,3.4,1
+"INC-00742","2025-04-21","CLABE","Cambio de versión",166,417749.88,40,TRUE,11,1.33,8
+"INC-00743","2025-04-16","CLABE","Réplica rezagada",262,1170994.05,97,TRUE,6,3.23,19
+"INC-00744","2025-04-08","CLABE","Validación de cuenta",1,2278.16,18,TRUE,6,0.6,0
+"INC-00745","2025-04-30","CLABE","Error de conciliación",197,503103.39,179,TRUE,7,8.95,32
+"INC-00746","2025-04-14","CLABE","Réplica rezagada",281,355038.3,84,FALSE,17,2.8,23
+"INC-00747","2025-04-14","Tarjeta","Saturación de cola",56,31422.72,23,TRUE,1,0.77,1
+"INC-00748","2025-04-03","Tarjeta","Cambio de versión",38,110359.38,70,TRUE,3,2.33,3
+"INC-00749","2025-04-29","Tarjeta","Saturación de cola",32,20780.22,29,TRUE,7,0.97,1
+"INC-00750","2025-04-23","Tarjeta","Error de conciliación",3,3319.61,41,TRUE,11,1.37,0
+"INC-00751","2025-04-26","Tarjeta","Validación de cuenta",5,5191.99,56,TRUE,9,1.87,0
+"INC-00752","2025-04-01","Tarjeta","Cambio de versión",655,592736.25,270,TRUE,4,18,133
+"INC-00753","2025-04-20","Tarjeta ","Validación de cuenta",1,834.2,16,TRUE,6,0.53,0
+"INC-00754","2025-04-19","Tarjeta","Validación de cuenta",7,12798.89,38,TRUE,3,1.27,1
+"INC-00755","2025-04-21","Tarjeta","Error de conciliación",16,25612.8,32,TRUE,3,1.07,1
+"INC-00756","2025-04-03","Tarjeta","Réplica rezagada",246,103710.71,116,TRUE,4,3.87,22
+"INC-00757","2025-04-07","Celular","Error de conciliación",6,3087.47,66,TRUE,7,2.2,0
+"INC-00758","2025-04-05","Celular","Réplica rezagada",16,10316.5,55,TRUE,12,1.83,1
+"INC-00759","2025-05-12","CLABE","Saturación de cola",381,982027.82,87,TRUE,23,4.35,28
+"INC-00760","2025-05-23","CLABE","Intermitencia de enlace",19,77142.14,18,TRUE,5,0.6,1
+"INC-00761","2025-05-28","CLABE","Error de conciliación",21,43610.17,29,TRUE,15,0.97,1
+"INC-00762","2025-05-21","CLABE","Saturación de cola",52,44074.33,27,TRUE,7,0.9,1
+"INC-00763","2025-05-30","CLABE","Intermitencia de enlace",47,43927.51,31,TRUE,2,1.03,1
+"INC-00764","2025-05-24","CLABE","Error de conciliación",7,17058.2,25,TRUE,3,0.83,0
+"INC-00765","2025-05-06","CLABE","Réplica rezagada",185,457607.37,161,TRUE,9,8.05,24
+"INC-00766","2025-05-05","CLABE","Intermitencia de enlace",8,19239.95,26,TRUE,3,0.87,0
+"INC-00767","2025-05-23","CLABE","Intermitencia de enlace",20,45870.35,16,TRUE,4,0.53,0
+"INC-00768","2025-05-26","CLABE","Réplica rezagada",63,75428.92,39,TRUE,6,1.3,0
+"INC-00769","2025-05-08","CLABE","Réplica rezagada",625,1148840.19,122,TRUE,6,8.13,69
+"INC-00770","2025-05-09","CLABE","Error de conciliación",21,44803.55,49,TRUE,12,1.63,1
+"INC-00771","2025-05-18","Tarjeta","Validación de cuenta",1,993.6,18,TRUE,8,0.6,0
+"INC-00772","2025-05-05","Tarjeta","Saturación de cola",184,305788.74,122,TRUE,7,6.1,14
+"INC-00773","2025-05-24","Tarjeta","Error de conciliación",49,39846.61,59,FALSE,25,1.97,8
+"INC-00774","2025-05-27","Tarjeta","Error de conciliación",34,65659.97,167,TRUE,10,8.35,2
+"INC-00775","2025-05-30","Tarjeta","Error de conciliación",134,82226.1,82,FALSE,14,2.73,5
+"INC-00776","2025-05-20","Celular","Error de conciliación",24,32496.4,78,FALSE,21,2.6,1
+"INC-00777","2025-05-18","Celular","Validación de cuenta",10,8287.51,69,FALSE,50,2.3,1
+"INC-00778","2025-05-22","Celular","Réplica rezagada",34,20012.8,38,TRUE,5,1.27,1
+"INC-00779","2025-06-30","CLABE","Saturación de cola",351,473707.32,64,TRUE,2,3.2,18
+"INC-00780","2025-06-24","CLABE","Error de conciliación",79,102070.81,35,TRUE,13,1.17,1
+"INC-00781","2025-06-11","CLABE","Réplica rezagada",177,677283.35,76,TRUE,3,2.53,16
+"INC-00782","2025-06-03","CLABE","Error de conciliación",34,40215.97,52,TRUE,5,1.73,3
+"INC-00783","2025-06-22","CLABE","Error de conciliación",28,92611.45,36,TRUE,6,1.2,0
+"INC-00784","2025-06-25","CLABE","Réplica rezagada",167,280323.95,42,TRUE,6,1.4,6
+"INC-00785","2025-06-02","CLABE","Saturación de cola",272,328927.74,55,FALSE,35,1.83,13
+"INC-00786","2025-06-22","CLABE","Error de conciliación",25,47127.67,25,TRUE,3,0.83,0
+"INC-00787","2025-06-07","CLABE","Cambio de versión",130,141744.04,40,TRUE,9,1.33,7
+"INC-00788","2025-06-12","CLABE","Réplica rezagada",166,335553.11,88,TRUE,3,2.93,13
+"INC-00789","2025-06-11","CLABE","Saturación de cola",112,148955.31,26,TRUE,6,0.87,4
+"INC-00790","2025-06-24","CLABE","Validación de cuenta",2,6323.7,38,TRUE,19,1.27,0
+"INC-00791","2025-06-02","Tarjeta","Error de conciliación",37,37264.22,43,TRUE,9,1.43,0
+"INC-00792","2025-06-07","Tarjeta","Saturación de cola",17,14507.62,34,TRUE,3,1.13,1
+"INC-00793","2025-06-09","Tarjeta","Saturación de cola",105,134275.94,45,TRUE,7,1.5,3
+"INC-00794","2025-06-21","Tarjeta","Saturación de cola",38,35157.62,57,TRUE,4,1.9,3
+"INC-00795","2025-06-24","Tarjeta","Saturación de cola",53,59302.65,17,TRUE,8,0.57,0
+"INC-00796","2025-06-24","Tarjeta","Cambio de versión",257,165745.22,135,FALSE,25,6.75,27
+"INC-00797","2025-06-11","Celular","Error de conciliación",17,12303.18,38,TRUE,7,1.27,0
+"INC-00798","2025-06-02","Celular","Intermitencia de enlace",11,4465.31,24,TRUE,3,0.8,1
+"INC-00799","2025-07-29","CLABE","Cambio de versión",88,248393.42,59,FALSE,25,1.97,6
+"INC-00800","2025-07-31","CLABE ","Validación de cuenta",4,10113.39,47,FALSE,33,1.57,0
+"INC-00801","2025-07-23","CLABE","Intermitencia de enlace",17,51022.19,21,TRUE,7,0.7,1
+"INC-00802","2025-07-13","CLABE","Saturación de cola",28,79668.77,28,TRUE,4,0.93,0
+"INC-00803","2025-07-21","CLABE","Saturación de cola",5,9233.31,13,TRUE,4,0.43,0
+"INC-00804","2025-07-25","CLABE","Réplica rezagada",1209,2673446.49,131,TRUE,3,8.73,141
+"INC-00805","2025-07-04","CLABE","Réplica rezagada",119,265870.12,142,TRUE,12,7.1,16
+"INC-00806","2025-07-27","CLABE","Réplica rezagada",32,36119.4,107,TRUE,6,3.57,2
+"INC-00807","2025-07-16","CLABE","Réplica rezagada",609,1449413.08,329,FALSE,41,21.93,162
+"INC-00808","2025-07-23","CLABE","Validación de cuenta",14,29486.46,24,TRUE,12,0.8,0
+"INC-00809","2025-07-14","CLABE","Validación de cuenta",11,22567.65,30,TRUE,16,1,1
+"INC-00810","2025-07-15","CLABE","Intermitencia de enlace",28,30979.43,20,TRUE,4,0.67,2
+"INC-00811","2025-07-21","CLABE","Error de conciliación",1,4660.71,27,TRUE,5,0.9,0
+"INC-00812","2025-07-13","CLABE","Error de conciliación",11,11420.74,65,TRUE,6,2.17,0
+"INC-00813","2025-07-28","CLABE","Réplica rezagada",171,494235.83,99,TRUE,5,3.3,14
+"INC-00814","2025-07-19","Tarjeta","Réplica rezagada",307,586064.76,57,TRUE,9,2.85,24
+"INC-00815","2025-07-11","Tarjeta","Saturación de cola",52,51409.67,25,TRUE,10,0.83,2
+"INC-00816","2025-07-18","Tarjeta","Réplica rezagada",496,393545.86,208,FALSE,67,13.87,66
+"INC-00817","2025-07-24","Tarjeta","Réplica rezagada",194,229043.27,100,TRUE,3,3.33,21
+"INC-00818","2025-07-29","Tarjeta","Réplica rezagada",114,166400.47,46,TRUE,5,1.53,3
+"INC-00819","2025-07-13","Tarjeta","Réplica rezagada",268,170205.41,122,TRUE,6,6.1,24
+"INC-00820","2025-07-05","Tarjeta","Saturación de cola",65,96484.43,37,TRUE,14,1.23,2
+"INC-00821","2025-07-10","Tarjeta","Réplica rezagada",107,158889.19,108,TRUE,5,3.6,11
+"INC-00822","2025-07-27","Celular","Saturación de cola",3,2741.42,13,TRUE,3,0.43,1
+"INC-00823","2025-07-22","Celular","Saturación de cola",2,765.93,25,TRUE,9,0.83,0
+"INC-00824","2025-07-30","Celular","Validación de cuenta",1,467.83,54,FALSE,42,1.8,0
+"INC-00825","2025-07-21","Celular","Error de conciliación",15,11535.04,58,TRUE,2,1.93,1
+"INC-00826","2025-07-07","Celular","Réplica rezagada",206,114599.08,106,TRUE,6,3.53,22
+"INC-00827","2025-08-12","CLABE","Réplica rezagada",286,1102775.51,106,TRUE,4,3.53,35
+"INC-00828","2025-08-21","CLABE","Saturación de cola",11,81383.61,18,TRUE,11,0.6,1
+"INC-00829","2025-08-18","CLABE","Intermitencia de enlace",20,56311.65,54,TRUE,8,1.8,2
+"INC-00830","2025-08-03","CLABE","Intermitencia de enlace",3,4556.18,16,TRUE,4,0.53,1
+"INC-00831","2025-08-09","CLABE","Intermitencia de enlace",16,58814.47,28,TRUE,5,0.93,1
+"INC-00832","2025-08-09","CLABE","Intermitencia de enlace",62,65179.88,31,FALSE,26,1.03,2
+"INC-00833","2025-08-20","CLABE","Saturación de cola",54,71693.97,61,TRUE,4,2.03,4
+"INC-00834","2025-08-20","CLABE","Saturación de cola",42,100551.05,35,TRUE,5,1.17,2
+"INC-00835","2025-08-25","CLABE","Error de conciliación",19,17065.22,78,TRUE,9,2.6,2
+"INC-00836","2025-08-29","CLABE","Error de conciliación",90,234916.92,45,FALSE,31,1.5,3
+"INC-00837","2025-08-23","CLABE","Error de conciliación",10,26023,87,TRUE,3,2.9,0
+"INC-00838","2025-08-01","CLABE","Error de conciliación",44,70341.33,29,TRUE,4,0.97,2
+"INC-00839","2025-08-10","CLABE","Validación de cuenta",4,4800.73,13,TRUE,9,0.43,0
+"INC-00840","2025-08-19","CLABE","Error de conciliación",42,66564.2,26,TRUE,5,0.87,0
+"INC-00841","2025-08-23","CLABE","Réplica rezagada",857,789201.52,203,TRUE,8,13.53,146
+"INC-00842","2025-08-31","Tarjeta","Cambio de versión",119,68334.08,96,TRUE,35,3.2,11
+"INC-00843","2025-08-06","Tarjeta","Réplica rezagada",275,306987.01,197,TRUE,8,9.85,42
+"INC-00844","2025-08-18","Tarjeta","Validación de cuenta",10,12038.8,31,TRUE,8,1.03,1
+"INC-00845","2025-08-01","Tarjeta","Error de conciliación",5,15164.58,39,TRUE,13,1.3,0
+"INC-00846","2025-08-19","Tarjeta","Réplica rezagada",900,1436920.13,173,TRUE,7,11.53,118
+"INC-00847","2025-08-10","Tarjeta ","Saturación de cola",17,12778.84,34,TRUE,19,1.13,0
+"INC-00848","2025-08-26","Tarjeta","Intermitencia de enlace",22,26512.57,24,TRUE,8,0.8,1
+"INC-00849","2025-08-07","Tarjeta","Réplica rezagada",101,191872.18,53,TRUE,5,1.77,2
+"INC-00850","2025-08-22","Celular","Réplica rezagada",205,208352.63,169,FALSE,19,8.45,28
+"INC-00851","2025-08-16","Celular","Saturación de cola",58,26043.2,41,TRUE,3,1.37,2
+"INC-00852","2025-09-04","CLABE","Saturación de cola",24,34592.43,16,TRUE,2,0.53,1
+"INC-00853","2025-09-08","CLABE","Error de conciliación",2,4919.74,23,TRUE,11,0.77,0
+"INC-00854","2025-09-29","CLABE","Validación de cuenta",6,8596.38,27,TRUE,5,0.9,1
+"INC-00855","2025-09-16","CLABE","Intermitencia de enlace",51,164981.78,24,TRUE,10,0.8,2
+"INC-00856","2025-09-26","CLABE","Validación de cuenta",13,20801.97,37,TRUE,11,1.23,1
+"INC-00857","2025-09-28","CLABE","Intermitencia de enlace",7,49947.3,35,FALSE,8,1.17,0
+"INC-00858","2025-09-26","CLABE","Réplica rezagada",465,1170283.23,101,TRUE,11,5.05,57
+"INC-00859","2025-09-19","CLABE","Intermitencia de enlace",52,63423.82,21,TRUE,4,0.7,4
+"INC-00860","2025-09-20","CLABE","Saturación de cola",118,125271.02,42,TRUE,2,1.4,6
+"INC-00861","2025-09-27","CLABE","Saturación de cola",3,10374.6,25,TRUE,5,0.83,1
+"INC-00862","2025-09-20","CLABE","Réplica rezagada",96,263423.56,61,TRUE,4,2.03,8
+"INC-00863","2025-09-24","CLABE","Saturación de cola",32,19623.49,41,TRUE,3,1.37,2
+"INC-00864","2025-09-04","CLABE","Réplica rezagada",317,772073.22,124,TRUE,3,8.27,35
+"INC-00865","2025-09-22","Tarjeta","Saturación de cola",14,31358.47,27,TRUE,10,0.9,1
+"INC-00866","2025-09-02","Tarjeta","Cambio de versión",26,26323.5,55,FALSE,18,1.83,1
+"INC-00867","2025-09-09","Tarjeta","Saturación de cola",116,256287.82,54,TRUE,4,1.8,2
+"INC-00868","2025-09-06","Tarjeta","Error de conciliación",5,3782.62,39,TRUE,9,1.3,0
+"INC-00869","2025-09-21","Tarjeta","Error de conciliación",50,67875.35,79,TRUE,5,2.63,1
+"INC-00870","2025-09-02","Tarjeta","Error de conciliación",33,22544.95,86,TRUE,3,2.87,2
+"INC-00871","2025-09-11","Tarjeta","Réplica rezagada",45,48185.83,167,FALSE,58,8.35,7
+"INC-00872","2025-09-14","Tarjeta","Validación de cuenta",15,15458.11,67,TRUE,11,2.23,0
+"INC-00873","2025-09-23","Tarjeta","Error de conciliación",17,19083.05,106,FALSE,34,3.53,1
+"INC-00874","2025-09-11","Celular","Intermitencia de enlace",32,16493.26,70,FALSE,30,2.33,1
+"INC-00875","2025-10-02","CLABE","Saturación de cola",51,119097.55,27,TRUE,4,0.9,1
+"INC-00876","2025-10-25","CLABE","Réplica rezagada",446,321888.93,112,TRUE,6,5.6,52
+"INC-00877","2025-10-22","CLABE","Intermitencia de enlace",57,93149.09,56,TRUE,36,1.87,2
+"INC-00878","2025-10-09","CLABE","Réplica rezagada",783,2473397.67,176,TRUE,3,11.73,100
+"INC-00879","2025-10-31","CLABE","Intermitencia de enlace",18,64509.07,14,TRUE,3,0.47,0
+"INC-00880","2025-10-27","CLABE","Saturación de cola",101,288775.51,70,TRUE,7,2.33,3
+"INC-00881","2025-10-20","CLABE","Cambio de versión",24,62147.26,44,TRUE,2,1.47,1
+"INC-00882","2025-10-02","CLABE","Validación de cuenta",5,4021.19,27,TRUE,5,0.9,0
+"INC-00883","2025-10-31","CLABE","Saturación de cola",36,64992.82,24,TRUE,3,0.8,2
+"INC-00884","2025-10-05","CLABE","Saturación de cola",52,167547.87,47,TRUE,4,1.57,3
+"INC-00885","2025-10-28","CLABE","Réplica rezagada",587,1020019.96,146,TRUE,10,9.73,76
+"INC-00886","2025-10-09","CLABE","Validación de cuenta",23,83061.5,17,TRUE,5,0.57,1
+"INC-00887","2025-10-09","CLABE","Saturación de cola",34,165308.3,36,TRUE,4,1.2,5
+"INC-00888","2025-10-21","CLABE","Cambio de versión",242,1195962.19,152,TRUE,2,7.6,34
+"INC-00889","2025-10-11","CLABE","Saturación de cola",62,80557.48,18,TRUE,4,0.6,2
+"INC-00890","2025-10-07","CLABE","Validación de cuenta",5,10832.07,23,TRUE,3,0.77,0
+"INC-00891","2025-10-28","CLABE","Error de conciliación",235,336082.72,154,FALSE,29,7.7,38
+"INC-00892","2025-10-30","Tarjeta","Saturación de cola",28,67466.24,40,TRUE,3,1.33,1
+"INC-00893","2025-10-11","Tarjeta","Validación de cuenta",1,903.29,19,TRUE,5,0.63,0
+"INC-00894","2025-10-15","Tarjeta ","Réplica rezagada",77,56306.86,72,TRUE,7,2.4,4
+"INC-00895","2025-10-03","Tarjeta","Intermitencia de enlace",32,61753.22,42,TRUE,18,1.4,1
+"INC-00896","2025-10-13","Tarjeta","Réplica rezagada",122,97313.33,64,TRUE,7,2.13,11
+"INC-00897","2025-10-11","Tarjeta","Intermitencia de enlace",58,118960.59,29,TRUE,12,0.97,1
+"INC-00898","2025-10-22","Tarjeta","Réplica rezagada",222,515699.62,164,FALSE,25,8.2,38
+"INC-00899","2025-10-12","Tarjeta","Error de conciliación",63,86819.74,78,FALSE,11,2.6,4
+"INC-00900","2025-10-31","Tarjeta","Réplica rezagada",658,968309.47,88,FALSE,25,4.4,66
+"INC-00901","2025-10-10","Tarjeta","Cambio de versión",151,411400.7,72,TRUE,4,2.4,7
+"INC-00902","2025-10-09","Celular","Error de conciliación",3,2409.57,30,TRUE,7,1,0
+"INC-00903","2025-10-04","Celular","Error de conciliación",3,716.85,55,TRUE,4,1.83,0
+"INC-00904","2025-11-30","CLABE","Réplica rezagada",189,163366.27,44,TRUE,4,1.47,9
+"INC-00905","2025-11-29","CLABE","Saturación de cola",180,105840.98,107,FALSE,11,3.57,12
+"INC-00906","2025-11-16","CLABE","Error de conciliación",38,71073.69,113,TRUE,4,3.77,6
+"INC-00907","2025-11-03","CLABE","Saturación de cola",98,311585.7,22,TRUE,7,0.73,0
+"INC-00908","2025-11-23","CLABE","Intermitencia de enlace",8,15236.6,14,TRUE,8,0.47,0
+"INC-00909","2025-11-29","CLABE","Error de conciliación",46,201147.89,46,TRUE,3,1.53,3
+"INC-00910","2025-11-06","CLABE","Cambio de versión",278,846849.61,55,TRUE,17,1.83,15
+"INC-00911","2025-11-20","CLABE","Saturación de cola",127,178704.34,48,TRUE,7,1.6,12
+"INC-00912","2025-11-07","CLABE","Cambio de versión",335,940679.04,102,TRUE,4,5.1,34
+"INC-00913","2025-11-27","CLABE","Error de conciliación",5,10926.24,53,TRUE,9,1.77,0
+"INC-00914","2025-11-05","CLABE","Réplica rezagada",268,438581.13,62,TRUE,4,2.07,16
+"INC-00915","2025-11-18","CLABE","Saturación de cola",77,61090.02,17,TRUE,6,0.57,2
+"INC-00916","2025-11-19","CLABE","Validación de cuenta",13,25051.08,87,FALSE,64,2.9,1
+"INC-00917","2025-11-13","CLABE","Validación de cuenta",5,3087.43,45,TRUE,8,1.5,0
+"INC-00918","2025-11-30","CLABE","Saturación de cola",113,136374.26,46,TRUE,4,1.53,7
+"INC-00919","2025-11-23","CLABE","Intermitencia de enlace",50,125057.7,39,TRUE,6,1.3,5
+"INC-00920","2025-11-15","CLABE","Error de conciliación",6,20738.97,29,TRUE,8,0.97,0
+"INC-00921","2025-11-11","CLABE","Intermitencia de enlace",44,88878.08,16,TRUE,3,0.53,2
+"INC-00922","2025-11-10","CLABE","Error de conciliación",1,952.62,34,TRUE,5,1.13,1
+"INC-00923","2025-11-17","CLABE","Saturación de cola",65,150068.46,39,TRUE,7,1.3,3
+"INC-00924","2025-11-03","CLABE","Cambio de versión",171,547498.68,170,TRUE,4,8.5,24
+"INC-00925","2025-11-02","Tarjeta","Réplica rezagada",299,192720.54,59,TRUE,7,1.97,17
+"INC-00926","2025-11-16","Tarjeta","Error de conciliación",4,7692.55,63,TRUE,5,2.1,1
+"INC-00927","2025-11-15","Tarjeta","Validación de cuenta",4,2363.07,24,TRUE,10,0.8,0
+"INC-00928","2025-11-15","Tarjeta","Saturación de cola",30,33012.78,37,TRUE,3,1.23,0
+"INC-00929","2025-11-29","Tarjeta","Réplica rezagada",53,54278.91,35,TRUE,9,1.17,1
+"INC-00930","2025-11-02","Tarjeta","Intermitencia de enlace",11,11252.81,12,TRUE,2,0.4,1
+"INC-00931","2025-11-19","Tarjeta","Validación de cuenta",6,3852.35,41,FALSE,30,1.37,0
+"INC-00932","2025-11-06","Tarjeta","Réplica rezagada",478,485527.41,59,TRUE,9,2.95,30
+"INC-00933","2025-11-18","Tarjeta","Saturación de cola",90,159742.37,43,TRUE,4,1.43,8
+"INC-00934","2025-11-06","Tarjeta","Saturación de cola",18,35002.2,26,TRUE,7,0.87,0
+"INC-00935","2025-11-23","Tarjeta","Error de conciliación",20,18130.32,37,TRUE,6,1.23,0
+"INC-00936","2025-11-11","Tarjeta","Saturación de cola",32,41468.41,32,TRUE,8,1.07,1
+"INC-00937","2025-11-10","Tarjeta","Réplica rezagada",74,123845.99,76,TRUE,9,2.53,5
+"INC-00938","2025-11-16","Tarjeta","Validación de cuenta",10,5693.03,29,TRUE,8,0.97,0
+"INC-00939","2025-11-18","Tarjeta","Cambio de versión",20,13635.94,45,TRUE,6,1.5,0
+"INC-00940","2025-11-09","Celular","Saturación de cola",33,39532.74,75,FALSE,43,2.5,2
+"INC-00941","2025-11-23","Celular ","Réplica rezagada",42,19138.03,97,TRUE,14,3.23,2
+"INC-00942","2025-11-19","Celular","Intermitencia de enlace",2,1843.95,49,TRUE,2,1.63,0
+"INC-00943","2025-11-23","Celular","Réplica rezagada",2,1162.32,124,TRUE,5,6.2,2
+"INC-00944","2025-11-08","Celular","Intermitencia de enlace",24,20281.19,44,TRUE,8,1.47,2
+"INC-00945","2025-11-17","Celular","Saturación de cola",9,2451.23,26,TRUE,8,0.87,1
+"INC-00946","2025-12-26","CLABE","Validación de cuenta",19,33701.35,20,TRUE,14,0.67,0
+"INC-00947","2025-12-12","CLABE","Validación de cuenta",11,24871.19,56,TRUE,3,1.87,1
+"INC-00948","2025-12-27","CLABE","Saturación de cola",106,214137.55,26,TRUE,4,0.87,4
+"INC-00949","2025-12-20","CLABE","Intermitencia de enlace",57,61297.13,55,TRUE,7,1.83,3
+"INC-00950","2025-12-21","CLABE","Saturación de cola",92,142738.49,36,TRUE,9,1.2,4
+"INC-00951","2025-12-19","CLABE","Validación de cuenta",9,14877.58,19,TRUE,11,0.63,1
+"INC-00952","2025-12-24","CLABE","Cambio de versión",179,212572.45,59,TRUE,4,1.97,12
+"INC-00953","2025-12-31","CLABE","Intermitencia de enlace",2,3852.12,27,TRUE,10,0.9,0
+"INC-00954","2025-12-30","CLABE","Saturación de cola",64,58538.1,47,FALSE,15,1.57,2
+"INC-00955","2025-12-18","CLABE","Intermitencia de enlace",108,325835.73,59,TRUE,2,1.97,6
+"INC-00956","2025-12-24","CLABE","Saturación de cola",141,269591.89,43,TRUE,5,1.43,9
+"INC-00957","2025-12-06","CLABE","Validación de cuenta",2,3836.87,9,TRUE,4,0.3,0
+"INC-00958","2025-12-13","Tarjeta","Réplica rezagada",35,54929.47,191,TRUE,4,9.55,9
+"INC-00959","2025-12-11","Tarjeta","Intermitencia de enlace",7,5268.3,19,TRUE,5,0.63,0
+"INC-00960","2025-12-29","Tarjeta","Réplica rezagada",1011,476487.32,130,TRUE,7,8.67,133
+"INC-00961","2025-12-19","Tarjeta","Saturación de cola",3,1866.55,19,TRUE,7,0.63,0
+"INC-00962","2025-12-29","Tarjeta","Intermitencia de enlace",8,8568.49,25,TRUE,16,0.83,0
+"INC-00963","2025-12-14","Tarjeta","Cambio de versión",88,128178.18,103,TRUE,12,3.43,9
+"INC-00964","2025-12-15","Tarjeta","Error de conciliación",61,30829.26,50,TRUE,18,1.67,1
+"INC-00965","2025-12-16","Tarjeta","Intermitencia de enlace",10,17224.26,86,TRUE,23,2.87,2
+"INC-00966","2025-12-24","Tarjeta","Saturación de cola",22,30383.26,45,TRUE,4,1.5,1
+"INC-00967","2025-12-03","Tarjeta","Intermitencia de enlace",51,52299.65,55,TRUE,5,1.83,2
+"INC-00968","2025-12-29","Celular","Saturación de cola",35,10020.43,35,TRUE,5,1.17,1
+"INC-00969","2025-12-03","Celular","Réplica rezagada",100,159305.81,153,TRUE,8,7.65,15
+"INC-00970","2025-12-09","Celular","Cambio de versión",196,162551.05,130,FALSE,22,6.5,21
+"INC-00971","2025-12-05","Celular","Error de conciliación",1,498.43,46,TRUE,3,1.53,0
+"INC-00001","2023-01-21","CLABE ","Cambio de versión",147,383594.73,58,TRUE,6,1.93,9
+"INC-00002","2023-01-23","CLABE","Cambio de versión",55,73076.91,98,TRUE,5,3.27,8
+"INC-00003","2023-01-06","CLABE","Saturación de cola",164,1029356.73,29,FALSE,10,0.97,6
+"INC-00004","2023-01-27","CLABE","Intermitencia de enlace",178,702793.33,62,FALSE,44,2.07,11

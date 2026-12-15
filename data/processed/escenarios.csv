@@ -1,0 +1,4 @@
+"nombre","frecuencia","severidad","supuestos","esperada","p95","p99","inesperada","media_simulada","error_mc"
+"Actual",1,1,"Frecuencia y costos por incidente de 2025.",668177.9,791766,852171.18,183993.28,668716.78,499.16
+"Refuerzo",0.9,0.8,"10% menos incidentes y 20% menos costo por incidente.",481088.09,575012.02,618797.31,137709.22,480812.65,378.84
+"Estrés",1.3,1.25,"30% más incidentes y 25% más costo por incidente.",1085789.09,1258331.4,1340922.47,255133.38,1085865.27,711.42
